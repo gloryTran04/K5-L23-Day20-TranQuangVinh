@@ -1,38 +1,40 @@
-# Bao cao danh gia Pre-label (Task 2)
+# Báo cáo đánh giá Pre-label (Task 2)
 
-- Nguoi thuc hien: Anh (Reviewer / QA Round 1)
-- Clip thu nghiem: `c06` (20 frame, `1280x720`) va pre-label toan bo 8 clip rieng `c03-c10`
-- Cong cu doi chieu: `python3 code/prelabel_eval.py`
+- **Người thực hiện:** Trần Thị Ngọc Ánh (Reviewer / QA Round 1)
+- **Clip thử nghiệm:** `c06` (20 frame, 1280 × 720)
+- **Phạm vi pre-label:** 8 clip `c03–c10`
+- **Công cụ đối chiếu:** `python3 code/prelabel_eval.py`, kết hợp đọc XML và kiểm box trên ảnh gốc
 
-## 1. Model lua chon
+## 1. Model lựa chọn
 
-| Lop nhan | Model / Prompt | Hinh trong CVAT | Han che ghi nhan |
+| Lớp nhãn | Model / Prompt | Hình trong CVAT | Hạn chế ghi nhận |
 | :--- | :--- | :--- | :--- |
-| `traffic_light` | `facebook/sam3` (SAM 3 Video, T4 GPU) | Box | Thieu thuoc tinh `color`/`relevance`; con box nho < 10 px |
-| `traffic_sign` | `facebook/sam3` (prompt `traffic sign`) | Box | Bat nham bien quang cao cua hang o `c05` |
-| `drivable` | `facebook/sam3` (prompt `road surface`) | Polygon | On dinh tren cao toc/nga tu, can sua bien xe do |
-| `lane` | `facebook/sam3` (prompt `lane marking`) | Polyline | Bi ngat thanh nhieu track ngan khi xe may che |
-| `road_curb` | `facebook/sam3` (prompt `road curb`) | Polyline | Thieu thuoc tinh `curb_type`/`side` |
+| `traffic_light` | SAM 3 Video (`traffic light`) | Box | Cần điền `color`, `relevance`, `occluded` và loại box dưới ngưỡng kích thước. |
+| `traffic_sign` | SAM 3 Video (`traffic sign`) | Box | Cần rà biển hiệu thương mại dễ bị nhận nhầm và bổ sung `sign_group`. |
+| `drivable` | SAM 3 Video (`road surface`) | Polygon | Cần chỉnh biên quanh xe, bó vỉa và đảo cứng. Trên `c06`, dùng polygon mẫu ở frame 0 để SAM 3 Tracker tạo vùng cho các frame tiếp theo. |
+| `lane` | SAM 3 Video (`lane marking`) | Polyline | Dự đoán có thể tách vạch thành nhiều track ngắn hoặc lệch tâm vạch. |
+| `road_curb` | SAM 3 Video (`road curb`) | Polyline | Cần rà đường bám chân bó vỉa và điền `curb_type`, `side`. |
 
-## 2. Thong ke 10 Track dau tien tren clip `c06` (ID 0–9, lop `traffic_light`)
+## 2. Thống kê 10 track đầu tiên trên clip `c06`
 
-*(Theo bao cao pre-label SAM 3 cua Anh trong `Day20_Prelabel_Report.md`)*
+Mẫu kiểm gồm track ID 0–9, đều thuộc lớp `traffic_light`. Khi đối chiếu bản gốc và bản bàn giao, 10 track giữ nguyên tọa độ box và phạm vi frame hiển thị. Bảng dưới đây ghi **mức xử lý cần thiết để đáp ứng guideline**.
 
-| Chi so | So luong | Ti le (%) | Ghi chu |
+| Chỉ số | Số lượng | Tỉ lệ | Ghi chú |
 | :--- | :---: | :---: | :--- |
-| Giu nguyen (`accept`) | 0 / 10 | 0% | Toa do box dung o f00-f11 nhung thieu thuoc tinh |
-| Phai sua (`edit`) | 10 / 10 | 100% | Phai dien `color`, `relevance`, `occluded` va bat `outside` cho 2 box < 10 px |
-| Phai xoa (`delete`) | 0 / 10 | 0% | Khong xoa track nao trong 10 track dau |
-| Bo sot (`missed`) | Can ra them | — | Chua do het toan bo clip rieng |
-| ID switch truoc khi sua | 0 | — | SAM 3 Video giu ID theo doi tuong trong tung clip |
+| Giữ nguyên (`accept`) | 0 / 10 | 0% | Các track trong mẫu vẫn cần bổ sung thuộc tính. |
+| Phải sửa (`edit`) | 10 / 10 | 100% | Bổ sung `color`, `relevance`, `occluded`. Rà `outside` cho track 0 tại f05 và track 5 tại f11. |
+| Phải xóa (`delete`) | 0 / 10 | 0% | Chưa có track nào trong mẫu cần xóa toàn bộ. |
+| Bỏ sót (`missed`) | Cần rà thêm| — | Cần đối chiếu các đối tượng hợp lệ trên toàn bộ 20 frame của `c06`. |
+| ID switch trước khi sửa | 0 | — | SAM 3 Video giữ ID theo đối tượng trong từng clip. |
 
-## 3. Ba cho model yeu / bo sot tren canh Viet Nam
+## 3. Các điểm cần rà từ kết quả pre-label
 
-1. **Khong gan duoc thuoc tinh:** SAM 3 chi xuat hinh hoc, toan bo thuoc tinh (`color`, `relevance`, `sign_group`, `line_style`, `curb_type`, `side`) phai dien tay va kiem tra chong flicker.
-2. **Bat nham bien quang cao & box duoi nguong:** Tai `c05`, SAM 3 xuat 13 track `traffic_sign` bao gom bien cua hang (`Agribank 50m`, `Klever Fruit`); tai `c06`, 2 box den o f05 va f11 chi dat 4 px va 3 px (< nguong 10 px).
-3. **Thieu nhan o clip dong xe / duong hep VN:** `c04` khong bat duoc `traffic_sign`, `c08` va `c10` khong bat duoc `traffic_light`, `lane` bi dut doan nhieu o `c03` (18 track) va `c06` (35 track).
+1. **Thiếu thuộc tính.** Cả 10 track đèn đã kiểm đều cần bổ sung thuộc tính theo guideline.
+2. **Box dưới ngưỡng.** Tại `c06`, track 0 ở f05 có cạnh ngắn 4 px và track 5 ở f11 có cạnh ngắn 3 px. Cả hai đều dưới ngưỡng 10 px cho đèn.
+3. **Nguy cơ bỏ sót hoặc tách track.** XML `c04` có 0 track `traffic_sign`, XML `c08` có 0 track `traffic_light` và `lane`, XML `c10` có 0 track `traffic_light`. Cần đối chiếu ảnh trước khi xác nhận các ca `missed`. Ở `c06`, bản SAM 3 gốc có 66 track `lane`, trong đó 48 track chỉ hiển thị 1–3 frame.
 
-## 4. Quyet dinh cho Round 1
+## 4. Quyết định cho Round 1
 
-- Dung file SAM 3 cua Anh lam ban khoi tao cho 8 clip rieng (`c03-c10`) de tiet kiem thoi gian khoanh vung `drivable` va vi tri den/bien.
-- Bat buoc loc bo track duoi nguong (< 10 px den, < 12 px bien), xoa bien quang cao, gop vach dut thanh 1 track va dien thuoc tinh o cap Track truoc khi ban giao.
+Dùng bản SAM 3 làm nhãn khởi tạo cho `c03–c10` để tiết kiệm thời gian xác định vị trí đèn, biển và vùng xe chạy. Trước khi bàn giao, rà các box dưới ngưỡng, loại nhãn nhận nhầm, kiểm tim vạch và chân bó vỉa, giữ ID nhất quán và điền thuộc tính theo guideline.
+
+Gói bàn giao gồm **8 XML dạng Track, tổng 204 track**. Riêng `c06` có **61 track thuộc đủ 5 lớp**, gồm **3 track bó vỉa** và **1 track vùng xe chạy**.
