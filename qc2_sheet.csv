@@ -67,3 +67,23 @@ S62,teamA_c06_annotator3.xml,7,12,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chu
 S63,teamA_c06_annotator3.xml,2,14,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
 S64,teamA_c06_annotator3.xml,8,15,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
 S65,teamA_c06_annotator3.xml,2,17,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S66,teamA_c04_annotator1.xml,10,0,road_curb,polyline,QCV-23,nhẹ,FAIL,Đường ướt bóng cây khiến polyline bó vỉa hơi rung nhẹ giữa các frame
+S67,teamA_c04_annotator1.xml,10,1,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S68,teamA_c04_annotator1.xml,10,2,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S69,teamA_c04_annotator1.xml,10,3,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S70,teamA_c07_team_gold.xml,17,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S71,teamA_c07_team_gold.xml,10,1,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S72,teamA_c07_team_gold.xml,5,2,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S73,teamA_c07_team_gold.xml,2,3,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S74,teamA_c08_team_gold.xml,9,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S75,teamA_c08_team_gold.xml,10,1,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S76,teamA_c08_team_gold.xml,10,2,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S77,teamA_c08_team_gold.xml,1,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S78,teamA_c09_team_gold.xml,4,0,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S79,teamA_c09_team_gold.xml,14,1,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S80,teamA_c09_team_gold.xml,4,2,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S81,teamA_c09_team_gold.xml,8,3,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S82,teamA_c10_annotator4.xml,18,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S83,teamA_c10_annotator4.xml,10,1,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S84,teamA_c10_team_gold.xml,18,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S85,teamA_c10_team_gold.xml,10,1,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1

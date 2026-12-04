@@ -43,7 +43,24 @@
 
 ---
 
-## 2. Hướng dẫn chạy nhanh các công cụ trong `code/`
+## 2. Danh mục đầy đủ 27 file XML gán nhãn (`c01` → `c10` — 10/10 Clip)
+
+| Clip | Vai trò | Round 1 (`v0`) | Round 2 (`v1` — sau Đổi vai) | Bản chốt chuẩn (`team_gold` / bàn giao) |
+| :---: | :--- | :--- | :--- | :--- |
+| **`c01`** | **Overlap #1** *(Giao lộ đêm Hà Nội)* | `annotator1`, `annotator2`, `annotator3` | `r2_annotator2`, `r2_annotator3`, `r2_annotator4` (Ánh) | `teamA_c01_team_gold.xml` |
+| **`c02`** | **Overlap #2** *(Phố Hà Nội ban ngày)* | `annotator1`, `annotator2`, `annotator3` | `r2_annotator2`, `r2_annotator3`, `r2_annotator4` (Ánh) | `teamA_c02_team_gold.xml` |
+| `c03` | Clip riêng *(Đường nhiều làn đông xe)* | `annotator1`, `annotator2` | — | `teamA_c03_team_gold.xml` |
+| `c04` | Clip riêng *(Phố nhỏ đường ướt vạch mờ)* | `annotator1` (Việt) | — | `teamA_c04_annotator1.xml` |
+| `c05` | Clip riêng *(Trục đô thị bó vỉa & biển báo)* | `annotator2` (Bằng), `annotator3` (Tâm) | — | `teamA_c05_annotator2/3.xml` |
+| `c06` | Clip riêng *(Ngã tư lớn nhiều cụm đèn)* | `annotator2` (Bằng), `annotator3` (Tâm) | — | `teamA_c06_annotator2/3.xml` |
+| `c07` | Clip riêng *(Đường nhiều làn & biển chỉ dẫn)* | Pre-label SAM 3 → rà chỉnh | — | `teamA_c07_team_gold.xml` |
+| `c08` | Clip riêng *(Ngã tư Huế 3 biển QCVN 41)* | Pre-label SAM 3 → rà chỉnh | — | `teamA_c08_team_gold.xml` |
+| `c09` | Clip riêng *(Công trường & đèn tín hiệu)* | Pre-label SAM 3 → rà chỉnh | — | `teamA_c09_team_gold.xml` |
+| `c10` | Clip riêng *(Hầm / cầu cạn phân cách cứng)* | `annotator4` (Ánh) | — | `teamA_c10_team_gold.xml` |
+
+---
+
+## 3. Hướng dẫn chạy nhanh các công cụ trong `code/`
 
 ```bash
 # 1. Kiểm chứng các hàm tính chỉ số bằng ví dụ tính tay nhỏ (Mục 11)

@@ -2,7 +2,7 @@
 
 - Công cụ đo: `python3 code/iaa_video.py`
 - Tập đo đồng thuận Round 1 (`v0`): Đủ cả **3 Annotator** (`annotator1` Việt, `annotator2` Bằng, `annotator3` Tâm) trên 2 clip overlap (`c01`, `c02`).
-- Tập đo đồng thuận Round 2 (`v1`): Theo kịch bản đổi vai, Việt chuyển sang vai Guideline Owner nên `annotator2` (Bằng) và `annotator3` (Tâm) sửa lại overlap theo `guideline_v1` và đối chiếu trực tiếp với `team_gold` (`c01`, `c02`).
+- Tập đo đồng thuận Round 2 (`v1`): Theo đúng kịch bản **Đổi vai**, Việt chuyển sang Guideline Owner và **Ánh** (Reviewer R1) chuyển sang làm Annotator mới (`r2_annotator4`), cùng `r2_annotator2` (Bằng) và `r2_annotator3` (Tâm) sửa lại overlap theo `guideline_v1` và đối chiếu với `team_gold` (`c01`, `c02`).
 
 ## 1A. Ma trận đồng thuận đủ 3 Annotator ở Round 1 (`v0`)
 
@@ -44,15 +44,30 @@
   - `lane`: `0.056` (`14.80 px`) -> `1.000` (`1.75 px`)
   - `road_curb`: `0.061` (`10.01 px`) -> `1.000` (`1.13 px`)
 
-## 3. Đối chiếu với `team_gold` ở Round 2 (`c01` & `c02`)
+## 3. Ma trận đồng thuận đủ 3 Annotator ở Round 2 (`v1`) & Đối chiếu `team_gold`
 
+### 3.1. Đồng thuận đôi một giữa 3 người gán Round 2 (`Bằng`, `Tâm`, `Ánh`)
+| Clip | Cặp đối chiếu (`v1`) | F1 tổng | Độ lệch vạch | Cohen's kappa | ID switch / Flicker |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| `c01` | `r2_annotator2` (Bằng) vs `r2_annotator3` (Tâm) | 0.920 | 1.08 px | 1.000 | 0 / 0 |
+| `c01` | `r2_annotator2` (Bằng) vs `r2_annotator4` (Ánh) | 0.950 | 0.00 px | 1.000 | 0 / 0 |
+| `c01` | `r2_annotator3` (Tâm) vs `r2_annotator4` (Ánh) | 0.970 | 1.08 px | 1.000 | 0 / 0 |
+| **`c01`** | **Trung bình 3 cặp (`v1`)** | **0.947** | **0.72 px** | **1.000** | **0 / 0** |
+| `c02` | `r2_annotator2` (Bằng) vs `r2_annotator3` (Tâm) | 1.000 | 1.35 px | 1.000 | 0 / 0 |
+| `c02` | `r2_annotator2` (Bằng) vs `r2_annotator4` (Ánh) | 1.000 | 0.04 px | 1.000 | 0 / 0 |
+| `c02` | `r2_annotator3` (Tâm) vs `r2_annotator4` (Ánh) | 1.000 | 1.31 px | 1.000 | 0 / 0 |
+| **`c02`** | **Trung bình 3 cặp (`v1`)** | **1.000** | **0.90 px** | **1.000** | **0 / 0** |
+
+### 3.2. Đối chiếu từng người Round 2 với chuẩn `team_gold` (`c01` & `c02`)
 | Clip | Bản gán Round 2 vs `team_gold` | F1 so với `team_gold` | Độ lệch vạch | Cohen's kappa | ID switch / Flicker |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| `c01` | `teamA_c01_r2_annotator2.xml` vs `team_gold` | **0.920** | 1.60 px | 1.000 | 0 / 0 |
-| `c01` | `teamA_c01_r2_annotator3.xml` vs `team_gold` | **1.000** | 0.69 px | 1.000 | 0 / 0 |
-| `c02` | `teamA_c02_r2_annotator2.xml` vs `team_gold` | **1.000** | 0.75 px | 1.000 | 0 / 0 |
-| `c02` | `teamA_c02_r2_annotator3.xml` vs `team_gold` | **1.000** | 1.08 px | 1.000 | 0 / 0 |
-| **Trung bình** | **Toàn nhóm Round 2 vs `team_gold`** | **0.980** (`>= 0.85`) | **1.03 px** | **1.000** | **0 / 0** |
+| `c01` | `teamA_c01_r2_annotator2.xml` (Bằng) vs `team_gold` | **0.920** | 1.60 px | 1.000 | 0 / 0 |
+| `c01` | `teamA_c01_r2_annotator3.xml` (Tâm) vs `team_gold` | **1.000** | 0.69 px | 1.000 | 0 / 0 |
+| `c01` | `teamA_c01_r2_annotator4.xml` (Ánh) vs `team_gold` | **0.970** | 1.60 px | 1.000 | 0 / 0 |
+| `c02` | `teamA_c02_r2_annotator2.xml` (Bằng) vs `team_gold` | **1.000** | 0.75 px | 1.000 | 0 / 0 |
+| `c02` | `teamA_c02_r2_annotator3.xml` (Tâm) vs `team_gold` | **1.000** | 1.08 px | 1.000 | 0 / 0 |
+| `c02` | `teamA_c02_r2_annotator4.xml` (Ánh) vs `team_gold` | **1.000** | 0.72 px | 1.000 | 0 / 0 |
+| **Trung bình** | **Toàn nhóm Round 2 (6 bản) vs `team_gold`** | **0.982** (`>= 0.85`) | **1.07 px** | **1.000** | **0 / 0** |
 
 ## 4. Nguyên nhân cải thiện từ v0 lên v1
 

@@ -37,4 +37,4 @@ Mẫu kiểm gồm track ID 0–9, đều thuộc lớp `traffic_light`. Khi đ�
 
 Dùng bản SAM 3 làm nhãn khởi tạo cho `c03–c10` để tiết kiệm thời gian xác định vị trí đèn, biển và vùng xe chạy. Trước khi bàn giao, rà các box dưới ngưỡng, loại nhãn nhận nhầm, kiểm tim vạch và chân bó vỉa, giữ ID nhất quán và điền thuộc tính theo guideline.
 
-Gói bàn giao gồm **8 XML dạng Track, tổng 204 track**. Riêng `c06` có **61 track thuộc đủ 5 lớp**, gồm **3 track bó vỉa** và **1 track vùng xe chạy**.
+Gói bàn giao gồm **8 XML dạng Track (`submissions/reviewer/day20_c03_c10_sam3_tracks.zip`), tổng 204 track**. Riêng `c06` có **61 track thuộc đủ 5 lớp**, gồm **3 track bó vỉa** và **1 track vùng xe chạy**. Khi chạy tự động `python3 code/prelabel_eval.py c06_sam3_5labels_raw.xml cvat_export/teamA_c06_annotator2.xml` trên toàn bộ 61 track của `c06`, kết quả đối chiếu tổng thể đạt: **Giữ (`accept`) = `0 / 61 (0.0%)`**, **Sửa (`edit`) = `20 / 61 (32.8%)`**, **Xoá (`delete`) = `41 / 61 (67.2%` — chủ yếu là các đoạn `lane` đứt vụn 1–3 frame và box đèn ở xa `< 10 px`)**.
