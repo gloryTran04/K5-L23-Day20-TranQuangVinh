@@ -1,0 +1,629 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>29</id>
+      <size>20</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker />
+      <created>2026-12-04 04:57:20.929953+00:00</created>
+      <updated>2026-12-04 11:31:27.960521+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>29</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>None/api/jobs/29</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>team_gold</username>
+        <email />
+      </owner>
+      <assignee />
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#e8b624</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#e47039</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>curb_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>sidewalk</default_value>
+              <values>sidewalk
+median
+barrier</values>
+            </attribute>
+            <attribute>
+              <name>side</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>left</default_value>
+              <values>left
+right</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#29ad91</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>surface</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>normal</default_value>
+              <values>normal
+wet_glare
+construction</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#a57ce0</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>off_unknown</default_value>
+              <values>off_unknown
+red
+yellow
+green</values>
+            </attribute>
+            <attribute>
+              <name>relevance</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>ego_relevant</default_value>
+              <values>ego_relevant
+other_dir</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#459de5</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+prohibitory
+warning
+mandatory
+guide_info</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 12:16:31.354357+00:00</dumped>
+    <original_size>
+      <width>1280</width>
+      <height>720</height>
+    </original_size>
+  </meta>
+  <track id="0" label="road_curb" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="0" points="2.80,567.70;114.20,545.30;255.20,516.50;370.10,495.70;430.70,483.10" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="0" points="2.72,567.88;115.34,544.96;255.80,516.60;371.90,496.00;449.00,482.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="0" points="2.64,568.06;116.48,544.62;259.00,514.70;370.60,495.10;446.80,480.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="0" outside="0" occluded="0" points="2.61,567.98;116.23,544.63;258.67,514.90;371.34,494.64;446.44,480.31" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="0" outside="0" occluded="0" points="2.57,567.90;115.97,544.64;258.34,515.10;372.09,494.19;446.09,480.23" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="0" outside="0" occluded="0" points="2.54,567.82;115.72,544.65;258.01,515.30;372.83,493.73;445.73,480.14" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="0" outside="0" occluded="0" points="2.50,567.74;115.46,544.67;257.69,515.50;373.57,493.27;445.37,480.06" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="0" outside="0" occluded="0" points="2.47,567.66;115.21,544.68;257.36,515.70;374.31,492.81;445.01,479.97" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="0" outside="0" occluded="0" points="2.43,567.58;114.95,544.69;257.03,515.90;375.06,492.36;444.66,479.89" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="2.40,567.50;114.70,544.70;256.70,516.10;375.80,491.90;444.30,479.80" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="0" outside="0" occluded="0" points="2.60,565.80;119.20,542.60;265.05,513.80;378.15,491.55;442.95,479.90" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="2.80,564.10;123.70,540.50;273.40,511.50;380.50,491.20;441.60,480.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="0" outside="0" occluded="0" points="2.70,564.30;128.30,539.75;277.75,510.40;378.30,491.30;438.30,479.55" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="1" outside="0" occluded="0" points="2.60,564.50;132.90,539.00;282.10,509.30;376.10,491.40;435.00,479.10" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="3.60,564.00;133.50,539.80;285.20,509.20;377.80,491.30;433.00,478.90" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="3.36,561.92;128.78,537.06;278.40,510.30;368.90,493.10;427.70,480.60" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="2.90,564.00;124.70,539.30;272.40,512.10;361.20,494.20;414.60,483.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="2.50,564.30;120.90,540.20;266.60,514.50;351.90,495.10;409.60,484.60" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="3.10,566.00;115.90,543.00;261.80,515.30;346.20,497.80;414.70,484.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+    <polyline frame="19" keyframe="0" outside="0" occluded="0" points="3.10,566.00;115.90,543.00;261.80,515.30;346.20,497.80;414.70,484.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+    </polyline>
+  </track>
+  <track id="1" label="road_curb" source="manual">
+    <polyline frame="0" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="1" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="2" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="3" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="4" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="5" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="6" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="7" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="9" keyframe="1" outside="0" occluded="1" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">true</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="8" keyframe="1" outside="1" occluded="0" points="1195.70,719.00;1165.10,708.40;1146.70,701.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="1198.10,718.60;1167.50,707.00;1149.10,700.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="1202.40,718.60;1170.30,705.30;1138.90,691.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="12" keyframe="0" outside="0" occluded="0" points="1227.50,718.50;1173.60,695.25;1131.15,676.65" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="13" keyframe="1" outside="0" occluded="0" points="1252.60,718.40;1176.90,685.20;1123.40,661.90" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="1252.80,718.00;1174.40,686.20;1112.90,661.50" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="1244.60,718.60;1164.20,682.40;1099.40,654.70" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="1248.80,718.60;1159.20,679.60;1084.00,645.70" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="1243.70,718.60;1143.70,674.50;1066.80,638.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="1241.10,718.60;1135.40,673.60;1053.70,634.90" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+    <polyline frame="19" keyframe="0" outside="0" occluded="0" points="1241.10,718.60;1135.40,673.60;1053.70,634.90" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">right</attribute>
+    </polyline>
+  </track>
+  <track id="2" label="drivable" source="manual">
+    <polygon frame="0" keyframe="1" outside="0" occluded="0" points="2.40,718.60;2.80,568.60;262.40,516.50;429.60,484.70;440.30,505.20;427.30,574.50;427.80,649.20;484.90,654.90;492.60,636.60;687.80,643.90;696.50,662.70;745.30,661.80;756.70,564.30;840.30,559.80;836.50,638.10;964.90,656.10;1015.80,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="1" keyframe="1" outside="0" occluded="0" points="2.40,718.60;2.72,568.60;262.90,516.90;445.10,485.70;440.20,503.70;430.32,572.32;431.60,645.70;477.40,652.70;494.32,629.04;688.28,639.16;696.68,659.88;749.70,664.20;754.84,559.41;825.30,570.10;838.20,640.90;956.40,658.10;1009.80,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="2" keyframe="1" outside="0" occluded="0" points="2.40,717.98;2.64,568.60;262.15,514.20;441.93,480.80;442.00,495.55;431.30,573.20;433.68,643.30;478.65,650.43;491.34,632.68;690.56,641.52;700.90,664.10;749.10,660.10;754.40,584.60;756.60,558.70;827.20,552.40;847.90,584.10;839.40,634.80;920.60,649.60;996.20,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="3" keyframe="0" outside="0" occluded="0" points="2.44,717.94;2.60,567.95;261.51,514.38;444.87,479.70;444.93,491.99;434.53,565.60;435.63,635.82;473.94,648.62;493.11,632.19;692.15,640.25;701.48,660.75;750.22,659.47;754.63,596.55;758.47,555.10;821.27,549.40;841.87,576.98;842.01,631.46;923.92,655.23;995.68,718.46" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="4" keyframe="0" outside="0" occluded="0" points="2.49,717.91;2.56,567.30;260.87,514.57;447.82,478.60;447.87,488.43;437.76,558.00;437.58,628.33;469.23,646.82;492.16,635.32;497.59,628.09;693.74,638.98;700.63,654.03;703.50,660.77;751.33,658.83;754.87,608.50;760.33,551.50;815.33,546.40;835.84,569.87;836.50,623.50;852.73,632.73;927.23,660.85;995.16,718.32" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="5" keyframe="0" outside="0" occluded="0" points="2.53,717.87;2.52,566.65;260.23,514.75;450.76,477.50;450.80,484.88;440.98,550.40;439.54,620.85;464.52,645.01;492.57,636.64;500.72,625.79;695.33,637.71;700.50,649.00;704.80,659.10;752.45,658.20;755.10,620.45;762.20,547.90;809.40,543.40;829.82,562.75;835.05,617.85;859.40,631.70;930.55,666.48;994.63,718.18" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="6" keyframe="0" outside="0" occluded="0" points="2.58,717.84;2.48,566.00;259.58,514.93;453.71,476.40;453.73,481.32;444.21,542.80;441.49,613.37;459.82,643.21;492.98,637.96;503.85,623.49;696.92,636.44;700.37,643.97;706.10,657.43;753.57,657.57;755.33,632.40;764.07,544.30;803.47,540.40;823.79,555.63;833.60,612.20;866.07,630.67;933.87,672.11;994.11,718.04" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="7" keyframe="0" outside="0" occluded="0" points="2.62,717.80;2.44,565.35;258.94,515.12;456.66,476.53;447.44,535.20;443.45,605.88;455.11,641.40;493.39,639.28;506.97,621.20;698.51,635.17;700.23,638.93;707.40,655.77;755.13,650.64;765.93,540.70;797.53,537.40;817.76,548.52;832.15,606.55;872.73,629.63;937.18,677.73;993.59,717.91" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="8" keyframe="1" outside="0" occluded="0" points="2.67,717.77;2.40,564.70;258.30,515.30;459.60,474.20;450.67,527.60;445.40,598.40;450.40,639.60;493.80,640.60;510.10,618.90;700.10,633.90;708.70,654.10;755.80,656.30;767.80,537.10;791.60,534.40;811.73,541.40;830.70,600.90;879.40,628.60;940.50,683.36;993.07,717.77" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="9" keyframe="1" outside="0" occluded="0" points="2.50,718.60;2.80,566.50;260.40,515.50;454.40,475.90;466.00,483.40;448.00,567.80;453.70,644.90;482.00,651.30;507.50,630.00;702.50,636.25;707.30,651.30;754.60,651.90;763.65,544.95;780.90,537.80;804.10,542.90;822.80,579.75;878.40,623.60;937.70,678.48;991.10,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="10" keyframe="0" outside="0" occluded="0" points="2.45,718.35;2.60,565.25;268.00,513.55;446.90,479.15;470.85,484.25;453.52,556.86;458.75,637.90;493.33,644.45;516.60,625.30;695.30,634.43;706.60,641.83;709.00,649.35;754.95,650.85;765.98,546.08;778.23,540.38;786.85,536.80;813.25,568.80;822.60,587.23;886.70,631.25;967.30,698.54;994.00,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="11" keyframe="1" outside="0" occluded="0" points="2.40,718.10;2.40,564.00;275.60,511.60;439.40,482.40;475.70,485.10;459.04,545.92;463.80,630.90;504.65,637.60;525.70,620.60;688.10,632.60;710.70,647.40;755.30,649.80;768.30,547.20;792.80,535.80;822.40,594.70;895.00,638.90;996.90,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="12" keyframe="1" outside="0" occluded="0" points="2.40,717.93;2.40,564.15;278.65,510.20;434.05,481.80;482.10,485.70;477.60,498.25;464.42,553.81;469.05,627.00;511.48,631.05;526.40,614.35;692.30,628.52;697.95,633.70;709.25,641.10;753.60,643.35;766.15,539.35;778.25,536.25;795.90,545.95;822.53,591.70;881.00,617.30;910.80,628.80;961.50,675.60;1011.20,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="13" keyframe="1" outside="0" occluded="0" points="2.40,717.32;2.40,564.50;278.70,509.90;430.90,481.90;488.60,484.30;476.70,521.70;473.10,620.10;514.10,624.40;524.50,612.10;610.20,619.10;701.50,621.20;706.00,630.80;720.50,637.40;752.37,633.43;761.57,534.93;769.63,532.87;791.50,534.10;807.70,566.80;850.80,603.50;902.17,625.40;937.20,655.40;994.10,702.80;1016.30,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="14" keyframe="1" outside="0" occluded="0" points="2.40,718.60;2.40,565.10;289.10,509.80;428.70,482.60;491.70,486.60;477.10,542.70;477.20,618.60;515.80,620.60;529.60,612.00;584.80,615.50;698.60,613.70;705.40,622.40;714.80,630.70;737.20,632.30;751.13,623.52;761.20,537.30;775.50,532.90;789.30,532.50;801.30,565.00;820.20,580.20;857.30,605.30;890.10,594.00;948.20,664.00;986.00,698.50;1013.20,717.80" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="15" keyframe="1" outside="0" occluded="0" points="2.40,718.10;2.40,562.80;281.70,509.70;419.60,482.60;496.20,486.40;482.16,541.38;481.74,614.10;522.60,616.20;537.30,599.50;595.70,602.80;700.86,613.18;706.30,620.14;713.82,626.78;740.60,627.80;749.89,616.53;762.80,523.60;772.88,522.04;783.92,521.72;794.20,556.90;814.70,578.20;845.82,593.96;887.56,596.92;944.04,663.92;974.28,691.52;1012.04,717.46" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="16" keyframe="1" outside="0" occluded="0" points="2.40,717.60;2.40,564.80;274.70,511.60;410.90,484.10;500.50,486.70;487.22,540.06;486.28,609.60;521.70,612.90;535.50,598.50;579.25,606.13;703.12,612.66;707.20,617.88;712.84,622.86;739.50,624.90;748.60,615.10;752.90,569.90;756.70,526.50;771.60,524.50;782.00,525.10;795.70,569.60;818.70,591.50;857.60,593.10;887.70,586.50;933.90,647.20;976.50,682.50;1036.90,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="17" keyframe="1" outside="0" occluded="0" points="2.40,717.10;2.40,564.00;267.50,513.40;401.50,486.00;500.60,490.00;490.80,536.70;491.00,606.30;526.30,609.90;535.50,597.10;612.60,602.70;700.60,603.50;707.70,617.70;718.70,622.60;737.30,621.30;749.00,612.30;752.10,579.20;755.60,524.20;770.47,522.10;780.90,534.50;794.60,563.00;823.90,584.20;864.20,571.80;885.80,583.80;922.50,626.30;971.10,673.70;1048.00,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="18" keyframe="1" outside="0" occluded="0" points="2.40,716.60;2.40,566.00;261.60,515.70;401.50,487.80;504.40,490.70;494.50,540.40;494.80,602.00;510.90,606.70;529.60,607.00;543.40,591.90;705.25,607.30;708.80,616.60;723.20,619.90;736.90,619.10;745.70,610.70;751.50,562.10;753.60,523.10;772.10,519.30;777.20,534.10;806.40,577.70;844.70,582.20;884.80,580.90;903.90,611.50;960.60,664.70;1079.00,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="19" keyframe="1" outside="0" occluded="0" points="2.40,718.60;2.40,566.00;261.60,515.70;401.50,487.80;504.40,490.70;494.50,540.40;494.80,602.00;510.90,606.70;529.60,607.00;543.40,591.90;693.70,601.10;715.70,620.40;744.80,619.90;756.90,544.40;777.30,539.80;802.40,567.50;825.30,578.60;841.50,565.50;870.40,562.60;906.60,614.70;965.80,662.00;996.90,663.60;1003.30,640.80;1056.20,640.00;1236.60,718.60" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+  </track>
+  <track id="3" label="traffic_light" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="724.00" ytl="386.00" xbr="746.50" ybr="423.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="1" keyframe="1" outside="0" occluded="0" xtl="724.80" ytl="389.00" xbr="747.30" ybr="411.40" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="719.20" ytl="384.75" xbr="741.70" ybr="410.55" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="720.00" ytl="383.50" xbr="742.50" ybr="412.70" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="720.80" ytl="382.25" xbr="743.30" ybr="414.85" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="721.60" ytl="381.00" xbr="744.10" ybr="417.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="6" keyframe="1" outside="0" occluded="0" xtl="722.80" ytl="381.80" xbr="745.90" ybr="409.10" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="724.12" ytl="381.04" xbr="747.78" ybr="408.54" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="725.44" ytl="380.28" xbr="749.66" ybr="407.98" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="726.76" ytl="379.52" xbr="751.54" ybr="407.42" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="728.08" ytl="378.76" xbr="753.42" ybr="406.86" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="occluded">false</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="11" keyframe="1" outside="0" occluded="0" xtl="729.40" ytl="378.00" xbr="755.30" ybr="406.30" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="12" keyframe="1" outside="0" occluded="0" xtl="731.20" ytl="376.75" xbr="757.50" ybr="403.70" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="13" keyframe="1" outside="0" occluded="0" xtl="733.27" ytl="375.23" xbr="759.97" ybr="404.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="14" keyframe="1" outside="0" occluded="0" xtl="734.93" ytl="374.12" xbr="762.03" ybr="404.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="737.07" ytl="373.31" xbr="765.25" ybr="403.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="739.20" ytl="372.50" xbr="768.46" ybr="402.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="17" keyframe="1" outside="0" occluded="0" xtl="741.33" ytl="370.00" xbr="771.67" ybr="400.80" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="18" keyframe="1" outside="0" occluded="0" xtl="743.47" ytl="370.20" xbr="774.89" ybr="399.40" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="752.53" ytl="373.87" xbr="783.95" ybr="403.07" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+    </box>
+  </track>
+  <track id="4" label="traffic_sign" source="manual">
+    <box frame="0" keyframe="1" outside="0" occluded="0" xtl="737.00" ytl="381.00" xbr="766.00" ybr="408.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="1" keyframe="0" outside="0" occluded="0" xtl="738.00" ytl="381.00" xbr="767.00" ybr="408.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="2" keyframe="0" outside="0" occluded="0" xtl="739.00" ytl="379.00" xbr="768.00" ybr="407.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="3" keyframe="0" outside="0" occluded="0" xtl="741.00" ytl="379.00" xbr="770.00" ybr="407.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="4" keyframe="0" outside="0" occluded="0" xtl="742.00" ytl="380.00" xbr="773.00" ybr="408.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="5" keyframe="1" outside="0" occluded="0" xtl="743.00" ytl="379.00" xbr="774.00" ybr="407.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="6" keyframe="0" outside="0" occluded="0" xtl="745.00" ytl="378.00" xbr="776.00" ybr="407.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="7" keyframe="0" outside="0" occluded="0" xtl="747.00" ytl="377.00" xbr="778.00" ybr="407.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="8" keyframe="0" outside="0" occluded="0" xtl="750.00" ytl="376.00" xbr="780.00" ybr="405.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="9" keyframe="0" outside="0" occluded="0" xtl="752.00" ytl="375.00" xbr="784.00" ybr="405.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="10" keyframe="0" outside="0" occluded="0" xtl="755.00" ytl="374.00" xbr="787.00" ybr="403.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="11" keyframe="0" outside="0" occluded="0" xtl="757.00" ytl="374.00" xbr="791.00" ybr="402.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="12" keyframe="0" outside="0" occluded="0" xtl="761.00" ytl="373.00" xbr="794.00" ybr="402.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="13" keyframe="0" outside="0" occluded="0" xtl="763.00" ytl="372.00" xbr="797.00" ybr="401.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="14" keyframe="0" outside="0" occluded="0" xtl="767.00" ytl="371.00" xbr="800.00" ybr="400.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="15" keyframe="0" outside="0" occluded="0" xtl="770.00" ytl="370.00" xbr="804.00" ybr="399.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="16" keyframe="1" outside="0" occluded="0" xtl="773.00" ytl="369.00" xbr="806.00" ybr="399.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="17" keyframe="0" outside="0" occluded="0" xtl="777.00" ytl="369.00" xbr="810.00" ybr="398.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="18" keyframe="0" outside="0" occluded="0" xtl="781.00" ytl="367.00" xbr="815.00" ybr="397.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+    <box frame="19" keyframe="1" outside="0" occluded="0" xtl="785.00" ytl="366.00" xbr="819.00" ybr="396.00" z_order="0">
+      <attribute name="occluded">false</attribute>
+      <attribute name="sign_group">prohibitory</attribute>
+    </box>
+  </track>
+</annotations>
