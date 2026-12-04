@@ -1,0 +1,995 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>29</id>
+      <size>20</size>
+      <mode>interpolation</mode>
+      <overlap>0</overlap>
+      <bugtracker />
+      <created>2026-12-04 04:57:20.929953+00:00</created>
+      <updated>2026-12-04 11:31:27.960521+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>19</stop_frame>
+      <frame_filter />
+      <segments>
+        <segment>
+          <id>29</id>
+          <start>0</start>
+          <stop>19</stop>
+          <url>None/api/jobs/29</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>Bang</username>
+        <email>26ai.tamtm2@vinuni.edu.vn</email>
+      </owner>
+      <assignee />
+      <labels>
+        <label>
+          <name>lane</name>
+          <color>#e8b624</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>line_style</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>solid</default_value>
+              <values>solid
+dashed
+double</values>
+            </attribute>
+            <attribute>
+              <name>color</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>white</default_value>
+              <values>white
+yellow</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>road_curb</name>
+          <color>#e47039</color>
+          <type>polyline</type>
+          <attributes>
+            <attribute>
+              <name>curb_type</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>sidewalk</default_value>
+              <values>sidewalk
+median
+barrier</values>
+            </attribute>
+            <attribute>
+              <name>side</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>left</default_value>
+              <values>left
+right</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>drivable</name>
+          <color>#29ad91</color>
+          <type>polygon</type>
+          <attributes>
+            <attribute>
+              <name>surface</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>normal</default_value>
+              <values>normal
+wet_glare
+construction</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_light</name>
+          <color>#a57ce0</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>color</name>
+              <mutable>True</mutable>
+              <input_type>select</input_type>
+              <default_value>off_unknown</default_value>
+              <values>off_unknown
+red
+yellow
+green</values>
+            </attribute>
+            <attribute>
+              <name>relevance</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>ego_relevant</default_value>
+              <values>ego_relevant
+other_dir</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>traffic_sign</name>
+          <color>#459de5</color>
+          <type>rectangle</type>
+          <attributes>
+            <attribute>
+              <name>sign_group</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>unknown</default_value>
+              <values>unknown
+prohibitory
+warning
+mandatory
+guide_info</values>
+            </attribute>
+            <attribute>
+              <name>occluded</name>
+              <mutable>True</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-12-04 12:16:31.354357+00:00</dumped>
+    <original_size>
+      <width>1280</width>
+      <height>720</height>
+    </original_size>
+  </meta>
+  <track id="0" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1017.00" ytl="280.00" xbr="1027.00" ybr="296.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1048.00" ytl="282.00" xbr="1058.00" ybr="299.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1085.00" ytl="282.00" xbr="1095.00" ybr="301.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1134.00" ytl="283.00" xbr="1147.00" ybr="303.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1196.00" ytl="287.00" xbr="1212.00" ybr="312.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="1" occluded="0" keyframe="1" xtl="1196.00" ytl="287.00" xbr="1212.00" ybr="312.00" z_order="0" />
+  </track>
+  <track id="1" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="466.00" ytl="267.00" xbr="476.00" ybr="283.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="448.00" ytl="270.00" xbr="458.00" ybr="287.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="426.00" ytl="272.00" xbr="437.00" ybr="293.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="409.00" ytl="272.00" xbr="421.00" ybr="293.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="384.00" ytl="281.00" xbr="399.00" ybr="305.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="356.00" ytl="267.00" xbr="373.00" ybr="297.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="316.00" ytl="259.00" xbr="334.00" ybr="290.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="253.00" ytl="222.00" xbr="276.00" ybr="263.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="147.00" ytl="201.00" xbr="177.00" ybr="253.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="156.00" ytl="160.00" xbr="197.00" ybr="229.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="156.00" ytl="160.00" xbr="197.00" ybr="229.00" z_order="0" />
+  </track>
+  <track id="2" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="507.00" ytl="269.00" xbr="518.00" ybr="287.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="493.00" ytl="273.00" xbr="504.00" ybr="290.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="476.00" ytl="275.00" xbr="488.00" ybr="293.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="464.00" ytl="276.00" xbr="477.00" ybr="298.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="449.00" ytl="286.00" xbr="463.00" ybr="310.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="429.00" ytl="272.00" xbr="446.00" ybr="301.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="403.00" ytl="265.00" xbr="423.00" ybr="299.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="361.00" ytl="231.00" xbr="384.00" ybr="271.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="287.00" ytl="212.00" xbr="317.00" ybr="263.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="156.00" ytl="159.00" xbr="199.00" ybr="230.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="125.00" ytl="209.00" xbr="138.00" ybr="229.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="11" outside="1" occluded="0" keyframe="1" xtl="125.00" ytl="209.00" xbr="138.00" ybr="229.00" z_order="0" />
+  </track>
+  <track id="3" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="446.00" ytl="232.00" xbr="456.00" ybr="258.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="424.00" ytl="232.00" xbr="438.00" ybr="260.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="401.00" ytl="230.00" xbr="414.00" ybr="265.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="381.00" ytl="221.00" xbr="396.00" ybr="263.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="354.00" ytl="226.00" xbr="371.00" ybr="272.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="321.00" ytl="204.00" xbr="340.00" ybr="257.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="276.00" ytl="186.00" xbr="296.00" ybr="248.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="205.00" ytl="134.00" xbr="232.00" ybr="210.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="89.00" ytl="89.00" xbr="122.00" ybr="187.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="1" occluded="0" keyframe="1" xtl="89.00" ytl="89.00" xbr="122.00" ybr="187.00" z_order="0" />
+  </track>
+  <track id="4" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="142.00" ytl="208.00" xbr="164.00" ybr="249.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="103.00" ytl="209.00" xbr="129.00" ybr="254.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="59.00" ytl="210.00" xbr="87.00" ybr="259.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="14.00" ytl="204.00" xbr="47.00" ybr="257.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="1" occluded="0" keyframe="1" xtl="14.00" ytl="204.00" xbr="47.00" ybr="257.00" z_order="0" />
+  </track>
+  <track id="5" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="944.00" ytl="246.00" xbr="966.00" ybr="276.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="968.00" ytl="244.00" xbr="993.00" ybr="277.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="996.00" ytl="242.00" xbr="1022.00" ybr="278.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1037.00" ytl="238.00" xbr="1066.00" ybr="279.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1085.00" ytl="239.00" xbr="1119.00" ybr="284.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="1151.00" ytl="224.00" xbr="1189.00" ybr="275.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="1236.00" ytl="212.00" xbr="1279.00" ybr="270.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="7" outside="1" occluded="0" keyframe="1" xtl="1236.00" ytl="212.00" xbr="1279.00" ybr="270.00" z_order="0" />
+  </track>
+  <track id="6" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="432.00" ytl="93.00" xbr="448.00" ybr="132.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="410.00" ytl="77.00" xbr="428.00" ybr="123.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="380.00" ytl="59.00" xbr="399.00" ybr="108.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="354.00" ytl="32.00" xbr="376.00" ybr="88.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="318.00" ytl="6.00" xbr="343.00" ybr="71.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="275.00" ytl="0.00" xbr="299.00" ybr="23.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="275.00" ytl="0.00" xbr="299.00" ybr="23.00" z_order="0" />
+  </track>
+  <track id="7" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="506.00" ytl="233.00" xbr="523.00" ybr="264.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="490.00" ytl="232.00" xbr="510.00" ybr="268.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="474.00" ytl="231.00" xbr="494.00" ybr="268.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="462.00" ytl="227.00" xbr="484.00" ybr="267.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="445.00" ytl="229.00" xbr="470.00" ybr="277.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="425.00" ytl="210.00" xbr="454.00" ybr="262.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="0" occluded="0" keyframe="1" xtl="398.00" ytl="192.00" xbr="433.00" ybr="254.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="355.00" ytl="142.00" xbr="396.00" ybr="217.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="280.00" ytl="101.00" xbr="331.00" ybr="194.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="149.00" ytl="9.00" xbr="219.00" ybr="134.00" z_order="0">
+      <attribute name="color">green</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="10" outside="1" occluded="0" keyframe="1" xtl="149.00" ytl="9.00" xbr="219.00" ybr="134.00" z_order="0" />
+  </track>
+  <track id="8" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="461.00" ytl="96.00" xbr="474.00" ybr="122.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="437.00" ytl="81.00" xbr="455.00" ybr="110.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="414.00" ytl="63.00" xbr="430.00" ybr="94.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="393.00" ytl="36.00" xbr="412.00" ybr="71.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="365.19" ytl="13.35" xbr="387.39" ybr="50.35" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">ego_relevant</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="1" occluded="0" keyframe="1" xtl="365.19" ytl="13.35" xbr="387.39" ybr="50.35" z_order="0" />
+  </track>
+  <track id="9" label="traffic_light" source="manual">
+    <box frame="0" outside="0" occluded="0" keyframe="1" xtl="1012.00" ytl="245.00" xbr="1023.00" ybr="275.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="1" outside="0" occluded="0" keyframe="1" xtl="1042.00" ytl="244.00" xbr="1054.00" ybr="276.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="2" outside="0" occluded="0" keyframe="1" xtl="1076.00" ytl="241.00" xbr="1090.00" ybr="277.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="3" outside="0" occluded="0" keyframe="1" xtl="1126.00" ytl="237.00" xbr="1140.00" ybr="277.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="4" outside="0" occluded="0" keyframe="1" xtl="1186.00" ytl="237.00" xbr="1200.00" ybr="281.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="5" outside="0" occluded="0" keyframe="1" xtl="1265.00" ytl="221.00" xbr="1279.00" ybr="275.00" z_order="0">
+      <attribute name="color">off_unknown</attribute>
+      <attribute name="relevance">other_dir</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="6" outside="1" occluded="0" keyframe="1" xtl="1265.00" ytl="221.00" xbr="1279.00" ybr="275.00" z_order="0" />
+  </track>
+  <track id="10" label="traffic_sign" source="manual">
+    <box frame="7" outside="0" occluded="0" keyframe="1" xtl="448.00" ytl="291.00" xbr="478.00" ybr="330.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="439.00" ytl="296.00" xbr="472.00" ybr="337.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="434.00" ytl="288.00" xbr="468.00" ybr="331.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="428.00" ytl="279.00" xbr="460.00" ybr="323.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="417.00" ytl="231.00" xbr="454.00" ybr="279.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="406.00" ytl="225.00" xbr="440.00" ybr="276.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="399.00" ytl="208.00" xbr="443.00" ybr="262.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="389.00" ytl="188.00" xbr="436.00" ybr="247.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="8.00" ytl="156.00" xbr="103.00" ybr="257.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="364.00" ytl="180.00" xbr="422.00" ybr="253.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="339.00" ytl="159.00" xbr="404.00" ybr="241.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="305.00" ytl="141.00" xbr="376.00" ybr="230.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="264.00" ytl="110.00" xbr="343.00" ybr="210.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+  </track>
+  <track id="11" label="traffic_sign" source="manual">
+    <box frame="8" outside="0" occluded="0" keyframe="1" xtl="774.00" ytl="382.00" xbr="803.00" ybr="422.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="9" outside="0" occluded="0" keyframe="1" xtl="815.00" ytl="388.00" xbr="853.00" ybr="441.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="890.00" ytl="406.00" xbr="937.00" ybr="477.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="1063.00" ytl="390.00" xbr="1136.00" ybr="506.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="1" keyframe="1" xtl="894.75" ytl="341.00" xbr="959.50" ybr="444.50" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">true</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="1" keyframe="1" xtl="726.50" ytl="292.00" xbr="783.00" ybr="383.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">true</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="1" keyframe="1" xtl="558.25" ytl="243.00" xbr="606.50" ybr="321.50" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">true</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="0" keyframe="1" xtl="390.00" ytl="194.00" xbr="430.00" ybr="260.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="16" outside="1" occluded="0" keyframe="1" xtl="390.00" ytl="194.00" xbr="430.00" ybr="260.00" z_order="0" />
+  </track>
+  <track id="12" label="traffic_sign" source="manual">
+    <box frame="10" outside="0" occluded="0" keyframe="1" xtl="417.00" ytl="324.00" xbr="443.00" ybr="371.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="11" outside="0" occluded="0" keyframe="1" xtl="404.00" ytl="279.00" xbr="430.00" ybr="328.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="12" outside="0" occluded="0" keyframe="1" xtl="378.00" ytl="274.00" xbr="412.00" ybr="329.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="13" outside="0" occluded="0" keyframe="1" xtl="359.00" ytl="259.00" xbr="398.00" ybr="318.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="14" outside="0" occluded="0" keyframe="1" xtl="329.00" ytl="239.00" xbr="380.00" ybr="308.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="15" outside="0" occluded="1" keyframe="1" xtl="281.00" ytl="235.00" xbr="341.50" ybr="318.50" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">true</attribute>
+    </box>
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="233.00" ytl="231.00" xbr="303.00" ybr="329.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="158.00" ytl="205.00" xbr="242.00" ybr="321.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="45.00" ytl="179.00" xbr="146.00" ybr="322.00" z_order="0">
+      <attribute name="sign_group">unknown</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="19" outside="1" occluded="0" keyframe="1" xtl="45.00" ytl="179.00" xbr="146.00" ybr="322.00" z_order="0" />
+  </track>
+  <track id="13" label="traffic_sign" source="manual">
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="512.00" ytl="277.00" xbr="550.00" ybr="308.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="508.00" ytl="269.00" xbr="549.00" ybr="301.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="500.00" ytl="266.00" xbr="541.00" ybr="300.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="493.00" ytl="253.00" xbr="537.00" ybr="288.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+  </track>
+  <track id="14" label="traffic_sign" source="manual">
+    <box frame="16" outside="0" occluded="0" keyframe="1" xtl="568.00" ytl="284.00" xbr="594.00" ybr="308.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="17" outside="0" occluded="0" keyframe="1" xtl="564.00" ytl="276.00" xbr="593.00" ybr="301.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="18" outside="0" occluded="0" keyframe="1" xtl="556.00" ytl="270.00" xbr="587.00" ybr="299.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+    <box frame="19" outside="0" occluded="0" keyframe="1" xtl="547.00" ytl="256.00" xbr="581.00" ybr="287.00" z_order="0">
+      <attribute name="sign_group">warning</attribute>
+      <attribute name="occluded">false</attribute>
+    </box>
+  </track>
+  <track id="15" label="lane" source="manual">
+    <polyline frame="5" outside="0" occluded="0" keyframe="1" points="545.0,600.0;500.0,594.0;479.0,589.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="6" outside="0" occluded="0" keyframe="1" points="468.0,615.0;416.0,609.0;386.0,604.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="7" outside="0" occluded="0" keyframe="1" points="394.0,594.0;425.0,588.0;447.0,582.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="8" outside="0" occluded="1" keyframe="1" points="607.0,545.0;570.5,540.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="9" outside="0" occluded="0" keyframe="1" points="607.0,545.0;570.5,540.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="10" outside="0" occluded="0" keyframe="1" points="600.0,644.0;566.0,640.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="11" outside="0" occluded="0" keyframe="1" points="338.0,580.0;345.0,573.0;354.0,565.0;360.0,559.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="12" outside="0" occluded="1" keyframe="1" points="338.0,580.0;345.0,573.0;354.0,565.0;360.0,559.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="13" outside="0" occluded="1" keyframe="1" points="338.0,580.0;345.0,573.0;354.0,565.0;360.0,559.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="14" outside="0" occluded="1" keyframe="1" points="338.0,580.0;345.0,573.0;354.0,565.0;360.0,559.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="15" outside="0" occluded="1" keyframe="1" points="65.0,715.0;74.0,708.0;84.0,699.0;93.0,691.0;104.0,684.0;114.5,676.0;124.0,668.0;135.0,659.0;145.0,652.0;156.0,644.0;167.0,636.0;178.0,628.0;188.0,619.0;199.0,612.0;210.0,604.0;221.0,595.0;232.0,588.0;242.0,579.5;253.0,571.5;264.0,564.0;275.0,555.0;286.0,548.0;298.0,539.0;309.0,531.5;320.0,523.5;331.0,515.0;342.0,508.0;354.0,500.0;365.0,492.0;377.0,483.0;389.0,476.0;400.0,468.0;412.0,459.0;424.0,451.0;437.0,443.5;449.0,436.0;462.0,428.0;474.0,420.0;487.0,411.0;499.0,404.0;504.0,399.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="16" outside="0" occluded="1" keyframe="1" points="65.0,715.0;74.0,708.0;84.0,699.0;93.0,691.0;104.0,684.0;114.5,676.0;124.0,668.0;135.0,659.0;145.0,652.0;156.0,644.0;167.0,636.0;178.0,628.0;188.0,619.0;199.0,612.0;210.0,604.0;221.0,595.0;232.0,588.0;242.0,579.5;253.0,571.5;264.0,564.0;275.0,555.0;286.0,548.0;298.0,539.0;309.0,531.5;320.0,523.5;331.0,515.0;342.0,508.0;354.0,500.0;365.0,492.0;377.0,483.0;389.0,476.0;400.0,468.0;412.0,459.0;424.0,451.0;437.0,443.5;449.0,436.0;462.0,428.0;474.0,420.0;487.0,411.0;499.0,404.0;504.0,399.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="17" outside="0" occluded="1" keyframe="1" points="65.0,715.0;74.0,708.0;84.0,699.0;93.0,691.0;104.0,684.0;114.5,676.0;124.0,668.0;135.0,659.0;145.0,652.0;156.0,644.0;167.0,636.0;178.0,628.0;188.0,619.0;199.0,612.0;210.0,604.0;221.0,595.0;232.0,588.0;242.0,579.5;253.0,571.5;264.0,564.0;275.0,555.0;286.0,548.0;298.0,539.0;309.0,531.5;320.0,523.5;331.0,515.0;342.0,508.0;354.0,500.0;365.0,492.0;377.0,483.0;389.0,476.0;400.0,468.0;412.0,459.0;424.0,451.0;437.0,443.5;449.0,436.0;462.0,428.0;474.0,420.0;487.0,411.0;499.0,404.0;504.0,399.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="18" outside="0" occluded="1" keyframe="1" points="65.0,715.0;74.0,708.0;84.0,699.0;93.0,691.0;104.0,684.0;114.5,676.0;124.0,668.0;135.0,659.0;145.0,652.0;156.0,644.0;167.0,636.0;178.0,628.0;188.0,619.0;199.0,612.0;210.0,604.0;221.0,595.0;232.0,588.0;242.0,579.5;253.0,571.5;264.0,564.0;275.0,555.0;286.0,548.0;298.0,539.0;309.0,531.5;320.0,523.5;331.0,515.0;342.0,508.0;354.0,500.0;365.0,492.0;377.0,483.0;389.0,476.0;400.0,468.0;412.0,459.0;424.0,451.0;437.0,443.5;449.0,436.0;462.0,428.0;474.0,420.0;487.0,411.0;499.0,404.0;504.0,399.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="19" outside="0" occluded="0" keyframe="1" points="65.0,715.0;74.0,708.0;84.0,699.0;93.0,691.0;104.0,684.0;114.5,676.0;124.0,668.0;135.0,659.0;145.0,652.0;156.0,644.0;167.0,636.0;178.0,628.0;188.0,619.0;199.0,612.0;210.0,604.0;221.0,595.0;232.0,588.0;242.0,579.5;253.0,571.5;264.0,564.0;275.0,555.0;286.0,548.0;298.0,539.0;309.0,531.5;320.0,523.5;331.0,515.0;342.0,508.0;354.0,500.0;365.0,492.0;377.0,483.0;389.0,476.0;400.0,468.0;412.0,459.0;424.0,451.0;437.0,443.5;449.0,436.0;462.0,428.0;474.0,420.0;487.0,411.0;499.0,404.0;504.0,399.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+  </track>
+  <track id="16" label="lane" source="manual">
+    <polyline frame="12" outside="0" occluded="0" keyframe="1" points="1124.5,442.0;1115.0,437.0;1042.0,423.0;1040.5,421.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="13" outside="0" occluded="0" keyframe="1" points="1094.0,424.0;1085.0,420.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="14" outside="0" occluded="0" keyframe="1" points="1147.0,436.0;1136.0,431.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="15" outside="0" occluded="1" keyframe="1" points="1100.5,433.5;1047.5,421.0;1044.0,417.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">true</attribute>
+    </polyline>
+    <polyline frame="16" outside="0" occluded="0" keyframe="1" points="1100.5,433.5;1047.5,421.0;1044.0,417.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="17" outside="0" occluded="0" keyframe="1" points="1137.0,439.0;1086.0,423.0" z_order="0">
+      <attribute name="line_style">dashed</attribute>
+      <attribute name="color">white</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="18" outside="1" occluded="0" keyframe="1" points="1137.0,439.0;1086.0,423.0" z_order="0" />
+  </track>
+  <track id="17" label="road_curb" source="manual">
+    <polyline frame="4" outside="0" occluded="0" keyframe="1" points="239.0,407.0;138.0,403.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="5" outside="0" occluded="0" keyframe="1" points="244.0,411.0;137.0,407.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="6" outside="0" occluded="0" keyframe="1" points="258.0,430.0;184.0,425.0;8.0,419.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="7" outside="0" occluded="0" keyframe="1" points="186.0,430.0;195.0,424.0;433.0,419.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="8" outside="0" occluded="0" keyframe="1" points="254.0,471.0;227.0,464.0;231.0,457.0;378.0,450.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="9" outside="0" occluded="0" keyframe="1" points="114.0,531.0;118.0,524.0;123.0,516.0;145.0,507.0;150.0,499.0;168.5,492.0;291.0,484.0;297.0,477.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="10" outside="0" occluded="0" keyframe="1" points="31.0,616.0;37.0,608.0;46.0,600.0;55.0,592.0;82.0,585.0;103.0,577.0;122.0,569.0;142.0,561.0;162.0,553.0;177.0,545.0;178.0,537.0" z_order="0">
+      <attribute name="curb_type">median</attribute>
+      <attribute name="side">left</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="11" outside="1" occluded="0" keyframe="1" points="31.0,616.0;37.0,608.0;46.0,600.0;55.0,592.0;82.0,585.0;103.0,577.0;122.0,569.0;142.0,561.0;162.0,553.0;177.0,545.0;178.0,537.0" z_order="0" />
+  </track>
+  <track id="18" label="road_curb" source="manual">
+    <polyline frame="10" outside="0" occluded="0" keyframe="1" points="917.0,525.0;906.0,517.0;895.0,510.0;830.0,502.0;815.0,494.0;803.0,486.0;791.0,478.0;776.0,470.0;764.0,462.0;752.0,453.0;740.0,446.0;728.0,438.0;715.0,430.0;705.0,423.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="11" outside="0" occluded="0" keyframe="1" points="1123.0,602.0;1114.0,594.0;1107.0,586.0;1098.0,579.0;1086.0,571.0;1070.0,563.0;980.0,556.0;957.0,547.0;945.0,538.0;933.0,531.0;921.0,523.0;910.0,515.0;898.0,507.0;886.0,498.0;873.0,491.0;862.0,483.0;849.0,475.0;837.0,467.0;825.0,459.0;813.0,451.0;801.0,443.0;789.0,434.0;777.0,427.0;764.0,419.0;752.0,411.0;739.0,403.0;727.0,395.0;719.0,387.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="12" outside="0" occluded="0" keyframe="1" points="1182.0,715.0;1172.0,708.0;1161.5,699.0;1151.0,692.0;1139.0,684.0;1126.0,676.0;1115.0,668.0;1103.0,660.0;1091.0,652.0;1079.0,644.0;1067.0,636.0;1056.0,628.0;1044.0,620.0;1033.0,612.0;1021.0,604.0;1010.0,596.0;999.0,588.0;988.0,580.0;977.5,572.0;967.0,564.0;957.0,556.0;947.0,547.5;935.0,540.0;924.0,532.0;912.0,524.0;901.0,516.0;889.0,508.0;877.0,500.0;865.0,492.0;853.0,484.0;841.0,476.0;829.0,468.0;817.0,460.0;805.0,452.0;794.0,444.0;783.0,436.0;770.0,428.0;758.0,420.0;743.0,412.0;731.0,404.0;725.0,397.0;722.0,391.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="13" outside="0" occluded="0" keyframe="1" points="1207.0,715.0;1196.0,707.0;1184.0,700.0;1173.0,692.0;1162.0,684.0;1151.0,676.0;1139.5,668.0;1128.0,660.0;1116.0,652.0;1104.0,644.0;1092.5,636.0;1081.0,628.0;1070.0,620.0;1058.0,612.0;1047.0,604.0;1035.0,596.0;1024.0,588.0;1013.0,580.0;1001.5,572.0;990.0,564.0;978.0,556.0;967.0,548.0;955.5,540.0;944.0,532.0;932.0,524.0;921.0,516.0;910.0,508.0;899.0,499.0;887.0,492.0;876.0,484.0;863.0,476.0;851.0,468.0;838.0,459.0;825.0,451.5;814.0,444.0;801.0,436.0;787.5,428.0;774.0,420.0;760.0,412.0;748.0,403.0;739.0,396.0;733.5,390.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="14" outside="0" occluded="0" keyframe="1" points="1207.0,715.0;1197.0,708.0;1186.0,700.0;1176.0,692.0;1165.0,684.0;1154.0,675.5;1143.0,668.0;1132.0,659.5;1120.0,652.0;1108.0,644.0;1097.0,636.0;1086.0,628.0;1074.0,620.0;1063.0,612.0;1052.0,604.0;1042.0,596.0;1031.0,588.0;1019.0,580.0;1007.0,572.0;996.0,564.0;984.0,556.0;973.0,547.5;961.0,540.0;950.0,532.0;938.0,524.0;926.0,516.0;914.0,508.0;902.0,500.0;889.0,492.0;878.0,484.0;865.0,476.0;852.0,468.0;840.5,460.0;828.0,452.0;816.0,444.0;804.5,436.0;792.0,428.0;780.0,420.0;768.0,412.0;756.0,404.0;746.0,396.0;742.0,389.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="15" outside="0" occluded="0" keyframe="1" points="1171.0,715.0;1161.0,708.0;1149.5,700.0;1139.0,692.0;1128.0,684.0;1118.0,676.0;1107.0,668.0;1096.0,660.0;1085.0,652.0;1073.0,644.0;1062.0,636.0;1051.0,628.0;1040.5,620.0;1029.0,612.0;1019.0,604.0;1008.0,596.0;997.0,588.0;986.0,580.0;975.0,572.0;965.0,564.0;953.5,556.0;942.0,548.0;931.5,540.0;920.0,532.0;908.0,524.0;897.0,516.0;885.0,508.0;873.0,500.0;861.5,492.0;850.0,484.0;837.0,476.0;825.0,468.0;813.0,460.0;801.0,452.0;789.0,444.0;777.0,436.0;766.0,428.0;758.0,420.0;752.0,413.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="16" outside="0" occluded="0" keyframe="1" points="1187.0,715.0;1175.0,707.0;1164.0,699.0;1154.0,692.0;1143.0,684.0;1132.0,676.0;1121.0,668.0;1110.0,660.0;1098.0,652.0;1087.0,644.0;1076.0,636.0;1065.0,628.0;1053.0,620.0;1042.0,612.0;1030.0,604.0;1019.0,596.0;1008.0,588.0;997.0,580.0;985.0,571.5;973.0,564.0;962.0,556.0;950.5,548.0;939.0,540.0;927.0,532.0;915.0,524.0;904.0,516.0;892.0,508.0;881.0,500.0;870.0,492.0;859.0,484.0;848.0,475.0;836.5,468.0;824.0,460.0;812.0,452.0;800.0,444.0;788.0,435.5;778.0,428.0;768.0,420.0;761.0,412.0;758.0,407.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="17" outside="0" occluded="0" keyframe="1" points="1170.0,715.0;1161.0,707.0;1153.0,699.0;1144.0,691.0;1134.0,684.0;1123.0,676.0;1113.0,668.0;1102.0,660.0;1091.0,652.0;1081.0,644.0;1070.0,636.0;1058.0,628.0;1047.0,620.0;1037.0,612.0;1026.0,604.0;1015.0,596.0;1004.0,588.0;993.5,579.5;982.0,572.0;971.0,564.0;961.0,556.0;950.0,548.0;939.0,540.0;927.0,532.0;916.0,524.0;905.0,516.0;895.0,507.0;883.0,500.0;872.0,492.0;861.0,484.0;850.0,476.0;838.5,468.0;827.0,460.0;816.0,452.0;805.0,444.0;794.0,436.0;783.0,428.0;774.0,420.0;766.0,412.0;762.0,407.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="18" outside="0" occluded="0" keyframe="1" points="1170.0,715.5;1160.0,707.5;1150.0,699.5;1140.0,692.0;1129.0,684.0;1118.0,676.0;1107.0,667.0;1096.0,660.0;1084.5,652.0;1073.0,644.0;1063.0,636.0;1052.0,628.0;1042.0,620.0;1031.0,612.0;1021.0,604.0;1010.5,596.0;1000.0,588.0;990.0,580.0;979.0,572.0;968.0,564.0;958.0,556.0;947.0,548.0;937.0,540.0;926.0,532.0;915.0,524.0;905.0,516.0;893.0,507.0;884.0,499.0;872.0,492.0;862.0,484.0;850.0,476.0;838.0,468.0;827.0,460.0;815.5,452.0;804.0,444.0;794.0,436.0;784.0,428.0;774.5,420.0;767.0,412.0;762.0,405.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+    <polyline frame="19" outside="0" occluded="0" keyframe="1" points="1179.0,716.0;1170.0,707.5;1160.0,699.0;1150.0,692.0;1140.0,684.0;1130.0,676.0;1119.0,668.0;1108.0,660.0;1097.5,652.0;1087.0,644.0;1076.5,635.0;1066.0,628.0;1054.0,620.0;1043.0,612.0;1032.0,604.0;1022.0,596.0;1011.0,588.0;1000.0,580.0;989.0,572.0;979.5,564.0;969.0,556.0;958.0,548.0;948.0,540.0;937.0,532.0;925.0,524.0;913.0,516.0;903.0,508.0;892.0,500.0;882.0,492.0;873.0,484.0;863.0,476.0;852.0,468.0;841.0,460.0;830.5,452.0;819.0,444.0;808.0,435.5;798.0,428.0;787.0,420.0;777.0,412.0;770.0,404.0;765.0,398.0" z_order="0">
+      <attribute name="curb_type">sidewalk</attribute>
+      <attribute name="side">right</attribute>
+      <attribute name="occluded">false</attribute>
+    </polyline>
+  </track>
+  <track id="19" label="drivable" source="manual">
+    <polygon frame="0" outside="0" occluded="0" keyframe="1" points="0.0,559.5;289.8,441.3;271.2,421.0;140.0,414.7;138.5,347.6;336.7,352.4;381.9,353.9;439.6,344.6;436.4,505.2;704.8,509.9;717.3,394.5;857.6,410.1;863.9,363.3;1280.0,369.0;1280.0,720.0;0.0,720.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="1" outside="0" occluded="0" keyframe="1" points="0.0,381.0;0.0,431.0;6.0,430.0;8.0,435.0;0.0,439.0;0.0,448.0;15.0,448.0;30.0,466.0;116.0,472.0;142.0,499.0;117.0,513.0;82.0,516.0;77.0,521.0;86.0,519.0;87.0,524.0;64.0,526.0;63.0,531.0;68.0,534.0;49.0,536.0;38.0,547.0;25.0,545.0;17.0,554.0;0.0,560.0;0.0,719.0;1279.0,719.0;1279.0,381.0;858.0,372.0;838.0,374.0;832.0,399.0;825.0,405.0;710.0,401.0;706.0,406.0;699.0,504.0;683.0,515.0;577.0,510.0;455.0,514.0;425.0,510.0;419.0,484.0;417.0,433.0;425.0,366.0;418.0,363.0;142.0,360.0;73.0,367.0;75.0,378.0;48.0,379.0;46.0,375.0;44.0,379.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="2" outside="0" occluded="0" keyframe="1" points="0.0,382.0;0.0,719.0;1279.0,719.0;1279.0,389.0;831.0,381.0;810.0,391.0;805.0,409.0;695.0,409.0;690.0,427.0;686.0,497.0;679.0,509.0;525.0,505.0;509.0,510.0;421.0,509.0;413.0,499.0;408.0,464.0;410.0,386.0;414.0,383.0;403.0,375.0;137.0,371.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="3" outside="0" occluded="0" keyframe="1" points="0.0,389.0;0.0,719.0;1279.0,719.0;1279.0,398.0;1087.0,396.0;800.0,388.0;793.0,396.0;791.0,409.0;785.0,413.0;687.0,413.0;687.0,424.0;681.0,433.0;679.0,492.0;668.0,503.0;593.0,505.0;583.0,500.0;510.0,500.0;495.0,505.0;427.0,503.0;419.0,498.0;412.0,466.0;416.0,452.0;415.0,393.0;410.0,388.0;362.0,387.0;351.0,382.0;283.0,385.0;192.0,379.0;48.0,383.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="4" outside="0" occluded="0" keyframe="1" points="0.0,413.0;0.0,719.0;1279.0,719.0;1279.0,413.0;1126.0,414.0;883.0,407.0;846.0,410.0;819.0,404.0;806.0,412.0;776.0,414.0;772.0,425.0;764.0,429.0;686.0,426.0;678.0,430.0;674.0,500.0;667.0,510.0;497.0,513.0;432.0,507.0;425.0,494.0;424.0,413.0;317.0,409.0;313.0,405.0;297.0,408.0;267.0,403.0;149.0,408.0;138.0,404.0;98.0,408.0;79.0,404.0;67.0,409.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="5" outside="0" occluded="0" keyframe="1" points="1279.0,422.0;1226.0,422.0;1220.0,418.0;1213.0,422.0;1127.0,421.0;1049.0,413.0;868.0,410.0;846.0,405.0;827.0,417.0;791.0,413.0;758.0,415.0;752.0,425.0;710.0,421.0;677.0,425.0;676.0,474.0;672.0,494.0;665.0,500.0;450.0,498.0;443.0,488.0;439.0,467.0;442.0,428.0;430.0,418.0;308.0,417.0;261.0,411.0;202.0,417.0;188.0,410.0;137.0,412.0;140.0,408.0;120.0,414.0;71.0,412.0;65.0,407.0;57.0,408.0;56.0,412.0;0.0,412.0;0.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="6" outside="0" occluded="0" keyframe="1" points="1279.0,441.0;1193.0,439.0;1127.0,428.0;1083.0,429.0;1078.0,425.0;1037.0,426.0;1035.0,422.0;1012.0,425.0;952.0,418.0;894.0,419.0;882.0,414.0;875.0,415.0;876.0,421.0;862.0,430.0;824.0,425.0;770.0,428.0;762.0,423.0;748.0,423.0;735.0,439.0;681.0,437.0;680.0,484.0;671.0,495.0;543.0,498.0;468.0,493.0;461.0,483.0;458.0,464.0;459.0,433.0;270.0,433.0;258.0,429.0;193.0,434.0;170.0,428.0;164.0,432.0;126.0,431.0;100.0,425.0;78.0,429.0;0.0,427.0;0.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="7" outside="0" occluded="0" keyframe="1" points="1279.0,434.0;1266.0,434.0;1249.0,426.0;1231.0,427.0;1225.0,421.0;1158.0,422.0;1113.0,416.0;1093.0,419.0;1086.0,414.0;1053.0,417.0;1039.0,410.0;988.0,406.0;917.0,406.0;913.0,418.0;906.0,423.0;812.0,421.0;765.0,411.0;758.0,405.0;752.0,408.0;748.0,404.0;743.0,410.0;740.0,404.0;726.0,413.0;729.0,420.0;718.0,429.0;694.0,428.0;686.0,434.0;683.0,458.0;676.0,465.0;606.0,465.0;603.0,461.0;492.0,465.0;482.0,459.0;475.0,424.0;398.0,438.0;231.0,441.0;208.0,436.0;106.0,439.0;100.0,435.0;36.0,439.0;29.0,434.0;0.0,441.0;0.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="8" outside="0" occluded="0" keyframe="1" points="1279.0,446.0;1224.0,444.0;1220.0,435.0;1126.0,437.0;1101.0,433.0;1103.0,428.0;1126.0,429.0;1085.0,425.0;1086.0,429.0;1079.0,429.0;1070.0,423.0;1055.0,426.0;1034.0,418.0;980.0,418.0;969.0,425.0;963.0,443.0;954.0,449.0;909.0,445.0;857.0,448.0;816.0,438.0;820.0,417.0;815.0,401.0;806.0,400.0;805.0,421.0;792.0,431.0;763.0,421.0;771.0,414.0;764.0,397.0;713.0,392.0;707.0,396.0;712.0,409.0;709.0,424.0;716.0,431.0;686.0,456.0;685.0,478.0;679.0,483.0;502.0,481.0;496.0,478.0;492.0,431.0;342.0,477.0;216.0,480.0;200.0,477.0;201.0,471.0;159.0,464.0;129.0,471.0;103.0,469.0;93.0,474.0;65.0,471.0;66.0,474.0;27.0,479.0;0.0,474.0;4.0,478.0;0.0,479.0;0.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="9" outside="0" occluded="0" keyframe="1" points="1279.0,456.0;1188.0,448.0;1184.0,442.0;1175.0,445.0;1171.0,440.0;1128.0,439.0;1122.0,436.0;1124.0,431.0;1117.0,438.0;1110.0,433.0;1120.0,428.0;1106.0,428.0;1110.0,431.0;1106.0,435.0;1101.0,430.0;1055.0,430.0;1041.0,468.0;1035.0,471.0;1001.0,464.0;988.0,469.0;901.0,469.0;863.0,463.0;860.0,458.0;828.0,452.0;807.0,438.0;811.0,436.0;813.0,401.0;807.0,397.0;704.0,386.0;699.0,391.0;703.0,398.0;695.0,401.0;695.0,416.0;701.0,425.0;694.0,475.0;686.0,489.0;520.0,488.0;497.0,474.0;511.0,464.0;509.0,431.0;504.0,430.0;448.0,454.0;434.0,454.0;411.0,464.0;396.0,461.0;391.0,468.0;397.0,472.0;377.0,473.0;358.0,485.0;353.0,482.0;345.0,492.0;327.0,499.0;315.0,498.0;304.0,509.0;267.0,513.0;247.0,520.0;239.0,516.0;233.0,525.0;224.0,525.0;221.0,539.0;27.0,540.0;21.0,550.0;11.0,541.0;0.0,543.0;6.0,546.0;0.0,549.0;0.0,717.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="10" outside="0" occluded="0" keyframe="1" points="1279.0,460.0;1241.0,457.0;1193.0,443.0;1182.0,488.0;1169.0,510.0;1143.0,510.0;1132.0,501.0;1110.0,500.0;1095.0,509.0;1077.0,506.0;1080.0,508.0;1072.0,508.0;1074.0,512.0;1014.0,514.0;988.0,509.0;985.0,517.0;981.0,513.0;975.0,517.0;966.0,508.0;964.0,512.0;952.0,512.0;960.0,506.0;955.0,502.0;944.0,501.0;922.0,488.0;917.0,492.0;884.0,473.0;888.0,447.0;886.0,399.0;702.0,381.0;699.0,383.0;705.0,387.0;707.0,401.0;700.0,408.0;704.0,453.0;697.0,491.0;544.0,495.0;526.0,488.0;525.0,400.0;504.0,411.0;492.0,408.0;497.0,411.0;493.0,418.0;497.0,425.0;474.0,431.0;475.0,439.0;462.0,450.0;394.0,479.0;336.0,483.0;324.0,480.0;329.0,483.0;322.0,485.0;325.0,491.0;313.0,492.0;309.0,497.0;301.0,490.0;211.0,490.0;214.0,497.0;206.0,501.0;163.0,498.0;177.0,502.0;169.0,503.0;169.0,507.0;157.0,502.0;138.0,506.0;140.0,512.0;158.0,515.0;157.0,522.0;159.0,517.0;164.0,522.0;196.0,517.0;211.0,521.0;216.0,518.0;214.0,515.0;223.0,516.0;219.0,512.0;247.0,511.0;255.0,521.0;236.0,527.0;235.0,534.0;239.0,536.0;220.0,546.0;218.0,552.0;189.0,561.0;170.0,574.0;91.0,607.0;42.0,636.0;24.0,637.0;32.0,643.0;15.0,658.0;23.0,661.0;21.0,666.0;13.0,668.0;7.0,658.0;2.0,663.0;6.0,668.0;0.0,670.0;0.0,710.0;34.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="11" outside="0" occluded="0" keyframe="1" points="1279.0,547.0;1227.0,551.0;1220.0,546.0;1200.0,545.0;1192.0,549.0;1197.0,543.0;1166.0,535.0;1157.0,542.0;1144.0,539.0;1134.0,543.0;1129.0,541.0;1137.0,537.0;1127.0,529.0;1095.0,534.0;1096.0,526.0;1090.0,519.0;1086.0,521.0;1085.0,516.0;1054.0,501.0;1064.0,496.0;1065.0,478.0;1059.0,418.0;1062.0,388.0;1055.0,381.0;923.0,359.0;713.0,340.0;710.0,346.0;714.0,354.0;708.0,368.0;713.0,383.0;711.0,435.0;700.0,447.0;543.0,449.0;535.0,428.0;531.0,386.0;526.0,391.0;524.0,386.0;531.0,378.0;517.0,370.0;514.0,376.0;499.0,371.0;501.0,378.0;494.0,378.0;498.0,381.0;496.0,387.0;481.0,380.0;489.0,387.0;463.0,391.0;470.0,396.0;467.0,399.0;478.0,405.0;475.0,415.0;464.0,419.0;459.0,416.0;462.0,412.0;457.0,411.0;450.0,419.0;436.0,421.0;376.0,450.0;357.0,453.0;354.0,459.0;343.0,458.0;340.0,463.0;332.0,460.0;291.0,472.0;265.0,471.0;259.0,481.0;237.0,477.0;229.0,485.0;216.0,488.0;210.0,485.0;220.0,481.0;198.0,479.0;191.0,481.0;197.0,486.0;190.0,491.0;176.0,486.0;185.0,480.0;175.0,483.0;175.0,478.0;166.0,482.0;147.0,478.0;147.0,483.0;164.0,497.0;153.0,500.0;148.0,496.0;135.0,501.0;129.0,498.0;114.0,506.0;105.0,499.0;86.0,498.0;89.0,504.0;106.0,502.0;110.0,508.0;103.0,507.0;101.0,512.0;95.0,506.0;82.0,510.0;59.0,507.0;48.0,512.0;33.0,508.0;29.0,512.0;5.0,510.0;3.0,513.0;10.0,516.0;0.0,519.0;4.0,530.0;0.0,534.0;5.0,535.0;4.0,539.0;18.0,540.0;19.0,546.0;7.0,551.0;16.0,549.0;19.0,551.0;15.0,553.0;22.0,557.0;5.0,561.0;5.0,576.0;0.0,582.0;6.0,588.0;0.0,591.0;4.0,615.0;2.0,706.0;13.0,713.0;6.0,716.0;20.0,719.0;1279.0,719.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="12" outside="0" occluded="0" keyframe="1" points="0.0,558.0;0.0,719.0;1015.0,719.0;1077.0,712.0;1087.0,719.0;1111.0,719.0;1108.0,708.0;1091.0,702.0;1093.0,698.0;956.0,593.0;913.0,552.0;739.0,423.0;719.0,414.0;716.0,439.0;708.0,446.0;551.0,449.0;543.0,438.0;540.0,383.0;523.0,378.0;521.0,363.0;513.0,369.0;433.0,383.0;424.0,388.0;425.0,397.0;416.0,398.0;422.0,403.0;413.0,403.0;417.0,406.0;406.0,425.0;411.0,428.0;406.0,432.0;395.0,432.0;392.0,439.0;379.0,447.0;325.0,467.0;322.0,472.0;310.0,471.0;304.0,479.0;289.0,478.0;282.0,484.0;272.0,478.0;265.0,481.0;266.0,488.0;197.0,492.0;194.0,497.0;188.0,496.0;195.0,503.0;187.0,510.0;192.0,515.0;189.0,520.0;105.0,520.0;104.0,509.0;91.0,511.0;93.0,519.0;102.0,517.0;104.0,521.0;32.0,529.0;39.0,533.0;38.0,539.0;105.0,539.0;102.0,545.0;28.0,545.0;13.0,548.0;13.0,555.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="13" outside="0" occluded="0" keyframe="1" points="0.0,579.0;0.0,719.0;1136.0,717.0;876.0,509.0;738.0,413.0;730.0,411.0;728.0,428.0;718.0,436.0;557.0,437.0;549.0,416.0;548.0,376.0;525.0,370.0;527.0,361.0;520.0,357.0;395.0,382.0;366.0,395.0;348.0,397.0;359.0,403.0;343.0,408.0;346.0,411.0;332.0,425.0;319.0,426.0;324.0,428.0;320.0,432.0;327.0,434.0;324.0,430.0;328.0,429.0;332.0,434.0;319.0,439.0;322.0,435.0;307.0,433.0;317.0,444.0;304.0,450.0;300.0,463.0;291.0,468.0;289.0,474.0;299.0,479.0;288.0,480.0;229.0,509.0;178.0,521.0;171.0,529.0;152.0,531.0;149.0,536.0;144.0,534.0;144.0,539.0;106.0,540.0;105.0,547.0;94.0,547.0;94.0,543.0;55.0,551.0;51.0,557.0;28.0,558.0;35.0,563.0;13.0,568.0;17.0,571.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="14" outside="0" occluded="0" keyframe="1" points="0.0,604.0;0.0,719.0;1140.0,716.0;1015.0,620.0;982.0,589.0;941.0,564.0;929.0,548.0;745.0,413.0;738.0,411.0;734.0,424.0;726.0,430.0;560.0,429.0;554.0,419.0;552.0,372.0;539.0,362.0;526.0,364.0;526.0,349.0;271.0,403.0;255.0,412.0;245.0,411.0;165.0,438.0;169.0,441.0;157.0,448.0;137.0,446.0;135.0,451.0;146.0,454.0;122.0,457.0;125.0,464.0;116.0,471.0;128.0,478.0;110.0,486.0;104.0,482.0;99.0,486.0;101.0,489.0;78.0,504.0;78.0,511.0;53.0,541.0;51.0,553.0;38.0,566.0;29.0,588.0;24.0,592.0;17.0,590.0;21.0,593.0;15.0,600.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="15" outside="0" occluded="0" keyframe="1" points="0.0,511.0;4.0,512.0;0.0,515.0;0.0,719.0;1098.0,717.0;1080.0,697.0;893.0,541.0;760.0,440.0;751.0,437.0;743.0,452.0;731.0,457.0;566.0,454.0;561.0,449.0;557.0,389.0;549.0,383.0;526.0,389.0;530.0,381.0;522.0,378.0;250.0,441.0;234.0,449.0;228.0,446.0;174.0,457.0;91.0,484.0;72.0,486.0;70.0,491.0;30.0,499.0;6.0,508.0;7.0,512.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="16" outside="0" occluded="0" keyframe="1" points="0.0,516.0;0.0,719.0;1112.0,716.0;967.0,593.0;775.0,443.0;757.0,439.0;749.0,458.0;575.0,458.0;566.0,450.0;562.0,390.0;541.0,378.0;210.0,464.0;171.0,480.0;157.0,478.0;33.0,512.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="17" outside="0" occluded="0" keyframe="1" points="0.0,526.0;0.0,719.0;1105.0,716.0;985.0,608.0;766.0,433.0;754.0,456.0;744.0,460.0;567.0,457.0;562.0,453.0;557.0,390.0;537.0,386.0;535.0,380.0;455.0,398.0;357.0,430.0;299.0,442.0;69.0,510.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="18" outside="0" occluded="0" keyframe="1" points="0.0,545.0;0.0,719.0;1097.0,716.0;1064.0,682.0;997.0,629.0;972.0,602.0;766.0,431.0;756.0,457.0;745.0,463.0;565.0,462.0;555.0,455.0;553.0,410.0;545.0,390.0;527.0,395.0;523.0,388.0;500.0,391.0;414.0,415.0;254.0,467.0;242.0,475.0;237.0,473.0;153.0,496.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+    <polygon frame="19" outside="0" occluded="0" keyframe="1" points="0.0,570.0;0.0,719.0;1048.0,719.0;1072.0,715.0;1081.0,719.0;1111.0,719.0;1107.0,709.0;775.0,429.0;766.0,426.0;760.0,453.0;754.0,458.0;562.0,458.0;549.0,449.0;549.0,408.0;544.0,390.0;526.0,390.0;516.0,395.0;513.0,387.0;503.0,387.0;278.0,456.0;6.0,551.0" z_order="0">
+      <attribute name="surface">normal</attribute>
+    </polygon>
+  </track>
+</annotations>
