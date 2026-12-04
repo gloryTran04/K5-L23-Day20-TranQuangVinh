@@ -1,37 +1,38 @@
-# Báo Cáo Đánh Giá Pre-label Trên Cảnh Giao Thông Việt Nam (Task 2)
+# Bao cao danh gia Pre-label (Task 2)
 
-- **Người thực hiện**: Ánh (Reviewer / QA Round 1)
-- **Clip chạy thử**: `c06` / `c03` (20 frame liên tiếp, `1280x720`)
-- **Công cụ đếm tự động**: `python3 code/prelabel_eval.py prelabel.xml edited.xml`
+- Nguoi thuc hien: Anh (Reviewer / QA Round 1)
+- Clip thu nghiem: `c06` (20 frame, `1280x720`) va pre-label toan bo 8 clip rieng `c03-c10`
+- Cong cu doi chieu: `python3 code/prelabel_eval.py`
 
----
+## 1. Model lua chon
 
-## 1. Model lựa chọn theo từng nhóm lớp
+| Lop nhan | Model / Prompt | Hinh trong CVAT | Han che ghi nhan |
+| :--- | :--- | :--- | :--- |
+| `traffic_light` | `facebook/sam3` (SAM 3 Video, T4 GPU) | Box | Thieu thuoc tinh `color`/`relevance`; con box nho < 10 px |
+| `traffic_sign` | `facebook/sam3` (prompt `traffic sign`) | Box | Bat nham bien quang cao cua hang o `c05` |
+| `drivable` | `facebook/sam3` (prompt `road surface`) | Polygon | On dinh tren cao toc/nga tu, can sua bien xe do |
+| `lane` | `facebook/sam3` (prompt `lane marking`) | Polyline | Bi ngat thanh nhieu track ngan khi xe may che |
+| `road_curb` | `facebook/sam3` (prompt `road curb`) | Polyline | Thieu thuoc tinh `curb_type`/`side` |
 
-| Nhóm phần tử đường | Model sử dụng | Lý do chọn & Khả năng chạy thực tế |
-| :--- | :--- | :--- |
-| `traffic_light`, `traffic_sign` | `YOLOv8n / YOLO11n (COCO)` *(hoặc model nhóm chọn)* | Chạy nhẹ trên CPU; phát hiện sẵn khung `traffic light`, nhưng chưa phân loại nhóm biển báo QCVN 41 Việt Nam |
-| `drivable`, `lane`, `road_curb` | `SegFormer / YOLOP` *(hoặc gán bán tự động Keyframe + Interpolation CVAT)* | Gợi ý biên vùng mặt đường cơ bản trên đoạn vạch rõ; yếu trên phố xe máy che vạch hoặc vạch mờ |
+## 2. Thong ke 10 Track dau tien tren clip `c06` (ID 0–9, lop `traffic_light`)
 
----
+*(Theo bao cao pre-label SAM 3 cua Anh trong `Day20_Prelabel_Report.md`)*
 
-## 2. Thống kê 10 Track đầu tiên trên Clip thử nghiệm
-
-| Phân loại xử lý | Số lượng Track | Tỉ lệ (%) | Ghi chú cụ thể |
+| Chi so | So luong | Ti le (%) | Ghi chu |
 | :--- | :---: | :---: | :--- |
-| **Giữ nguyên (`accept`)** | `... / 10` | `...%` | Khung đúng vị trí và giữ ổn định suốt clip |
-| **Phải sửa (`edit`)** | `... / 10` | `...%` | Phải co chỉnh biên hoặc bổ sung thuộc tính màu đèn / nhóm biển QCVN 41 |
-| **Phải xoá (`delete`)** | `... / 10` | `...%` | Bắt nhầm biển quảng cáo cửa hàng / đèn hậu xe máy thành đèn giao thông |
-| **Bỏ sót (`missed` — vẽ mới)** | `+... track` | — | Người gán phải tự tạo track mới bằng Keyframe + Interpolation |
-| **Số ID switch trước khi sửa** | `... lần` | — | Do model gán từng ảnh rời hoặc đứt track khi xe máy chạy cắt mặt |
+| Giu nguyen (`accept`) | 0 / 10 | 0% | Toa do box dung o f00-f11 nhung thieu thuoc tinh |
+| Phai sua (`edit`) | 10 / 10 | 100% | Phai dien `color`, `relevance`, `occluded` va bat `outside` cho 2 box < 10 px |
+| Phai xoa (`delete`) | 0 / 10 | 0% | Khong xoa track nao trong 10 track dau |
+| Bo sot (`missed`) | Can ra them | — | Chua do het toan bo clip rieng |
+| ID switch truoc khi sua | 0 | — | SAM 3 Video giu ID theo doi tuong trong tung clip |
 
----
+## 3. Ba cho model yeu / bo sot tren canh Viet Nam
 
-## 3. Ba hạn chế / chỗ Model bỏ sót điển hình trên cảnh Việt Nam (đã đưa vào `edge_cases.csv`)
-1. **Bỏ sót biển báo QCVN 41 Việt Nam (`traffic_sign`)**: Model học trên COCO chỉ biết `stop sign` bát giác của Mỹ/Âu, bỏ sót hoàn toàn **biển cấm tròn viền đỏ** (cấm đỗ, cấm rẽ trái trên cột sơn đỏ-trắng ở `c01`, `c08`) và **biển chỉ dẫn hình chữ nhật nền xanh**.
-2. **Đứt hoặc mất vạch làn (`lane`, `road_curb`) khi xe máy che khuất**: Dòng xe máy dày đặc chạy đè lên bó vỉa và vạch đứt (`c01`, `c03`, `c04`) làm model ngắt vụn vạch hoặc khoanh lẹm vùng `drivable`.
-3. **Không gán được thuộc tính màu đèn & nhầm đèn đếm ngược / quầng loá đêm**: Model không xuất thuộc tính `color` (`red`/`yellow`/`green`) và dễ bắt lố cả quầng sáng `bloom` ban đêm (`c01`).
+1. **Khong gan duoc thuoc tinh:** SAM 3 chi xuat hinh hoc, toan bo thuoc tinh (`color`, `relevance`, `sign_group`, `line_style`, `curb_type`, `side`) phai dien tay va kiem tra chong flicker.
+2. **Bat nham bien quang cao & box duoi nguong:** Tai `c05`, SAM 3 xuat 13 track `traffic_sign` bao gom bien cua hang (`Agribank 50m`, `Klever Fruit`); tai `c06`, 2 box den o f05 va f11 chi dat 4 px va 3 px (< nguong 10 px).
+3. **Thieu nhan o clip dong xe / duong hep VN:** `c04` khong bat duoc `traffic_sign`, `c08` va `c10` khong bat duoc `traffic_light`, `lane` bi dut doan nhieu o `c03` (18 track) va `c06` (35 track).
 
-## 4. Quyết định dùng Pre-label cho Round 1 (2 dòng lý do)
-- Chỉ giữ pre-label cho các khung `traffic_light` rõ nét để tiết kiệm thao tác tìm vị trí ban đầu, nhưng bắt buộc kiểm lại thuộc tính `color` theo cấp **Track**.
-- Với `lane`, `road_curb`, `drivable` và `traffic_sign` QCVN 41: vẽ trực tiếp trên CVAT bằng **Keyframe cách quãng (4–5 frame/lần) + nội suy (Interpolation)** nhanh và chính xác hơn sửa nhãn rác của model.
+## 4. Quyet dinh cho Round 1
+
+- Dung file SAM 3 cua Anh lam ban khoi tao cho 8 clip rieng (`c03-c10`) de tiet kiem thoi gian khoanh vung `drivable` va vi tri den/bien.
+- Bat buoc loc bo track duoi nguong (< 10 px den, < 12 px bien), xoa bien quang cao, gop vach dut thanh 1 track va dien thuoc tinh o cap Track truoc khi ban giao.

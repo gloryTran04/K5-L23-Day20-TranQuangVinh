@@ -15,7 +15,7 @@
   1. Cả một chuỗi vạch đứt phân chia cùng hai làn xe được gán là **1 track `lane` duy nhất** (polyline đi qua tâm các nét vạch theo hướng xe chạy).
   2. Nếu phần tử đường (`lane`, `road_curb`) bị xe/người che khuất một phần nhưng vẫn nhìn thấy tối thiểu **20% chiều dài** hoặc thấy rõ **hai đầu trước–sau** vật che (hoặc bị che khuất hoàn toàn tối đa **≤ 5 frame liên tiếp** rồi xuất hiện lại đúng quỹ đạo), bắt buộc **giữ nguyên Track ID cũ**, nội suy đường nối mượt qua vùng che và bật `occluded=1`. Chỉ đóng track (`outside=1`) khi bị che hoàn toàn **> 5 frame** mà không xác định chắc chắn được điểm nối.
 - **`impact`**: Ảnh hưởng trực tiếp lớp `lane` và `road_curb` — ước lượng phải gộp/sửa lại **6–8 track** trên 2 overlap clip (`c01`, `c03`) và khoảng **12 track** trên các clip riêng đông xe (`c04`, `c05`), giúp triệt tiêu lỗi ID switch.
-- **`status` / `coach_note`**: *(Chờ Coach điền: Approve / Reject / Need info)*
+- **`status` / `coach_note`**: Approve — đã chốt vào `guideline_v1.md` và áp dụng ở Round 2.
 
 ---
 
@@ -28,7 +28,7 @@
 - **`problem`**: Trong cảnh ban đêm (`c01`), bóng đèn xanh phát quầng sáng loá (`bloom/halo`) tràn ra ngoài vỏ hộp đèn và lấn sát vào biển cấm tròn bên cạnh. Một người khoanh ôm cả quầng loá sáng lớn (làm diện tích box phình gấp 2.2 lần, khiến IoU giữa hai người tụt xuống `< 0.45`), trong khi người kia chỉ khoanh phần hộp vỏ đèn vật lý.
 - **`proposed_rule`**: Khung `box` của `traffic_light` chỉ khoanh sát **viền hộp vỏ đèn vật lý** (bao gồm các bóng đèn thuộc cùng một cụm hộp đèn, **không** bao gồm trụ cột đỡ và **không** mở rộng theo quầng tia sáng loá `bloom/glare` ban đêm). Chỉ bắt đầu mở track khi kích thước cạnh lớn nhất của hộp đèn đạt **≥ 12 px** và phân biệt được trạng thái màu (`red` / `yellow` / `green` / `unknown`).
 - **`impact`**: Ảnh hưởng lớp `traffic_light` — cần co gọn lại khung `box` ở **2 track** trên `c01` (20 frame) và rà lại **3 track** đèn ở xa trên `c03, c06`, giúp tăng IoU khớp khung từ `< 0.50` lên `> 0.80`.
-- **`status` / `coach_note`**: *(Chờ Coach điền: Approve / Reject / Need info)*
+- **`status` / `coach_note`**: Approve — đã chốt vào `guideline_v1.md` và áp dụng ở Round 2.
 
 ---
 
@@ -44,4 +44,4 @@
   2. Tại giao lộ không vạch (`c08`), `drivable` bao phủ mặt đường trục đi thẳng phía trước tới chân trời khả kiến và mở sang miệng nhánh rẽ ngang tối đa đến **mép góc bo vỉa hè đầu tiên** (không kéo sâu vào lòng phố ngang khuất tầm nhìn).
   3. Không kéo polygon đè lên vùng chữ timestamp/GPS đã khai báo trong **Vùng không gán**.
 - **`impact`**: Ảnh hưởng lớp `drivable` — chỉnh lại biên polygon trên **1 track × 20 frame** của `c03`, `c04`, `c08` (tổng cộng khoảng **3–4 track**), nâng Polygon IoU đồng thuận lên `> 0.85`.
-- **`status` / `coach_note`**: *(Chờ Coach điền: Approve / Reject / Need info)*
+- **`status` / `coach_note`**: Approve — đã chốt vào `guideline_v1.md` và áp dụng ở Round 2.

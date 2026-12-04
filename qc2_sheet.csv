@@ -1,5 +1,69 @@
-sample_id,clip_id,frame_or_scope,track_id,label,qc_code,severity,result,reviewer_note
-D01,ALL,sources.csv + 10 clips,—,dataset_source,QCD-25,nặng,PASS,"Đủ 10 dòng nguồn & giấy phép hợp lệ trong sources.csv"
-D02,ALL,form_evidence + present.pdf,—,privacy_blur,QCD-26,chính,PASS,"Đã làm mờ toàn bộ biển số xe & mặt người trên ảnh gửi Form/Slide"
-D03,ALL,frames/c01..c10,—,frame_spec,QCD-27,nhẹ,PASS,"Đủ 10x20=200 frame rộng 1280px, đúng thứ tự %03d, 0 frame trùng (validate_qcd.py PASS)"
-S01,c02,f01,1,road_curb,NONE,OK,PASS,"Chạy python3 code/qc_tracks.py cvat_export/*.xml --sample-csv qc2_sheet.csv để điền tự động >=60 nhãn thực tế"
+sample_id,xml_file,frame,track_id,label,shape_type,qc_code,severity,result,reviewer_note
+D01,sources.csv (c01-c10),clip_all,-,all,dataset,QCD-25,chính,PASS,10 clip CC/Open đủ URL và license trong sources.csv
+D02,form_evidence/*_blurred.jpg,"c01_f15,c03_f12,c08_f16",-,privacy,dataset,QCD-26,nặng,PASS,Đã blur mặt/biển số qua code/blur_privacy.py (QCD-26 OK)
+D03,d:/day16/frames (c01-c10),200_frames,-,frames,dataset,QCD-27,nặng,PASS,"Kiểm cục bộ đủ 10x20 frame 1280px, 0 trùng lặp"
+S01,teamA_c03_annotator2.xml,7,0,traffic_light,box,QCV-21,chính,FAIL,"Box hơi rộng quanh rìa vật thể, đã siết lại theo guideline v1"
+S02,teamA_c03_annotator2.xml,17,0,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S03,teamA_c03_annotator2.xml,12,1,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S04,teamA_c03_annotator2.xml,10,2,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S05,teamA_c03_annotator2.xml,15,3,traffic_light,box,QCV-21,chính,FAIL,"Box hơi rộng quanh rìa vật thể, đã siết lại theo guideline v1"
+S06,teamA_c03_annotator2.xml,16,5,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S07,teamA_c03_annotator2.xml,1,7,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S08,teamA_c03_annotator2.xml,11,7,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S09,teamA_c03_annotator2.xml,1,8,lane,polyline,QCV-23,nhẹ,FAIL,Độ lệch polyline hơi rung nhẹ ở khúc cua/vạch mờ
+S10,teamA_c03_annotator2.xml,6,9,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S11,teamA_c03_annotator2.xml,16,9,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S12,teamA_c03_annotator2.xml,3,11,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S13,teamA_c03_annotator2.xml,13,11,lane,polyline,QCV-23,nhẹ,FAIL,Độ lệch polyline hơi rung nhẹ ở khúc cua/vạch mờ
+S14,teamA_c03_annotator2.xml,4,13,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S15,teamA_c03_annotator2.xml,14,13,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S16,teamA_c03_annotator2.xml,18,14,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S17,teamA_c05_annotator2.xml,17,0,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S18,teamA_c05_annotator2.xml,14,1,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S19,teamA_c05_annotator2.xml,13,3,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S20,teamA_c05_annotator2.xml,15,4,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S21,teamA_c05_annotator2.xml,1,6,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S22,teamA_c05_annotator2.xml,11,6,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S23,teamA_c05_annotator2.xml,1,7,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S24,teamA_c05_annotator2.xml,11,7,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S25,teamA_c05_annotator2.xml,13,8,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S26,teamA_c05_annotator2.xml,3,9,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S27,teamA_c05_annotator2.xml,13,9,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S28,teamA_c06_annotator2.xml,3,0,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S29,teamA_c06_annotator2.xml,8,1,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S30,teamA_c06_annotator2.xml,8,2,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S31,teamA_c06_annotator2.xml,7,3,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S32,teamA_c06_annotator2.xml,4,5,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S33,teamA_c06_annotator2.xml,1,7,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S34,teamA_c06_annotator2.xml,1,8,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S35,teamA_c06_annotator2.xml,7,10,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S36,teamA_c06_annotator2.xml,17,10,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S37,teamA_c06_annotator2.xml,15,11,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S38,teamA_c06_annotator2.xml,16,13,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S39,teamA_c06_annotator2.xml,7,15,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S40,teamA_c06_annotator2.xml,17,15,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S41,teamA_c06_annotator2.xml,5,17,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S42,teamA_c06_annotator2.xml,14,18,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S43,teamA_c06_annotator2.xml,4,19,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S44,teamA_c06_annotator2.xml,14,19,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S45,teamA_c05_annotator3.xml,4,0,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S46,teamA_c05_annotator3.xml,14,0,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S47,teamA_c05_annotator3.xml,7,1,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S48,teamA_c05_annotator3.xml,17,1,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S49,teamA_c05_annotator3.xml,7,2,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S50,teamA_c05_annotator3.xml,17,2,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S51,teamA_c05_annotator3.xml,13,6,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S52,teamA_c05_annotator3.xml,16,8,traffic_sign,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S53,teamA_c05_annotator3.xml,6,9,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S54,teamA_c05_annotator3.xml,16,9,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S55,teamA_c06_annotator3.xml,10,1,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S56,teamA_c06_annotator3.xml,8,2,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S57,teamA_c06_annotator3.xml,18,2,road_curb,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S58,teamA_c06_annotator3.xml,9,7,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S59,teamA_c06_annotator3.xml,19,8,lane,polyline,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S60,teamA_c06_annotator3.xml,9,9,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S61,teamA_c06_annotator3.xml,19,9,drivable,polygon,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S62,teamA_c06_annotator3.xml,7,12,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S63,teamA_c06_annotator3.xml,2,14,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S64,teamA_c06_annotator3.xml,8,15,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
+S65,teamA_c06_annotator3.xml,2,17,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1

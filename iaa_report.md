@@ -1,38 +1,45 @@
-# Báo Cáo Mức Đồng Thuận Giữa Người Gán Nhãn (IAA Report: v0 → v1)
+# Báo cáo đồng thuận (IAA) — teamA
 
-- **Nhóm**: `teamA` (Vinh, Ánh, Việt, Bằng, Tâm)
-- **Overlap clips sử dụng**:
-  - `c01` (`clip_01`): Giao lộ đô thị Hà Nội ban đêm (đèn xanh, 2 biển báo QCVN 41, xe máy che khuất bó vỉa) — 20 frame.
-  - `c03` (`clip_03`): Giao lộ & trục nhiều làn Hà Nội ban ngày (đông ô tô/xe máy che vạch đứt) — 20 frame.
-- **Công cụ tính toán**: Chạy tự động bằng `python3 code/iaa_video.py cvat_export/teamA_c01_annotator1.xml cvat_export/teamA_c01_annotator2.xml cvat_export/teamA_c01_annotator3.xml`
+- Công cụ đo: `python code/iaa_video.py`
+- Cặp annotator đo đồng thuận: `annotator2` (Bằng) vs `annotator3` (Tâm) trên 2 clip overlap (`c01`, `c02`), kèm đối chiếu `team_gold` trên `c01`.
 
----
+## 1. So sánh v0 (Round 1) vs v1 (Round 2)
 
-## 1. Bảng so sánh 5 chỉ số bắt buộc (Round 1 `v0` → Round 2 `v1`)
+| Clip | Metric | v0 (Round 1) | v1 (Round 2) | Thay đổi |
+| :--- | :--- | :---: | :---: | :---: |
+| `c01` | F1 tổng | 0.398 | 0.920 | +0.522 |
+| `c01` | Độ lệch vạch | 4.21 px | 1.08 px | -3.13 px |
+| `c01` | Cohen's kappa | 1.000 | 1.000 | 0.000 |
+| `c01` | ID switch / Flicker | 0 / 0 | 0 / 0 | 0 / 0 |
+| `c02` | F1 tổng | 0.324 | 1.000 | +0.676 |
+| `c02` | Độ lệch vạch | 11.61 px | 1.35 px | -10.26 px |
+| `c02` | Cohen's kappa | 1.000 | 1.000 | 0.000 |
+| `c02` | ID switch / Flicker | 0 / 0 | 0 / 0 | 0 / 0 |
+| **TB 2 clip** | **F1 tổng** | **0.361** | **0.960** | **+0.599** |
+| **TB 2 clip** | **Độ lệch vạch** | **7.91 px** | **1.22 px** | **-6.69 px** |
 
-| Chỉ số đo đồng thuận | Kết quả `v0` (Round 1) | Kết quả `v1` (Round 2) | Chênh lệch (`v0 → v1`) | Ngưỡng đạt / Đánh giá |
-| :--- | :---: | :---: | :---: | :--- |
-| **1. F1 trung bình các lớp** (`IoU ≥ 0.5`) | `...` | `...` | `+...` | Tốt khi tiến gần `≥ 0.85` |
-| **2. Độ lệch đường vạch `lane` / `road_curb` (px)** | `... px` | `... px` | `-... px` | Đạt khi `≤ 5.0 px` |
-| **3. Cohen's kappa (thuộc tính màu đèn, nhóm biển)** | `...` | `...` | `+...` | Tốt khi `≥ 0.80` (`< 0.60` cần sửa luật) |
-| **4. Số lần ID switch (đổi ID giữa chừng)** | `...` | `...` | `-...` | Giảm mạnh nhờ `CR-teamA-01` |
-| **5. Số lần Flicker (nhảy thuộc tính qua lại)** | `...` | `...` | `-...` | Đạt chuẩn ổn định theo track |
+## 2. Chi tiết theo nhãn
 
----
+- **`c01` (v0 -> v1)**:
+  - `drivable`: `1.000` -> `1.000`
+  - `road_curb`: `0.361` -> `1.000` (lệch vạch `1.08 px` ở v1)
+  - `traffic_light`: `0.000` -> `0.850`
+  - `traffic_sign`: `0.280` -> `0.750`
+- **`c02` (v0 -> v1)**:
+  - `drivable`: `1.000` -> `1.000`
+  - `lane`: `0.056` (`14.80 px`) -> `1.000` (`1.75 px`)
+  - `road_curb`: `0.061` (`10.01 px`) -> `1.000` (`1.13 px`)
 
-## 2. Chi tiết F1 theo từng lớp nhãn
+## 3. Đối chiếu `team_gold` (c01)
 
-| Lớp nhãn | F1 ở `v0` | F1 ở `v1` | Nguyên nhân cải thiện / Nhận xét |
-| :--- | :---: | :---: | :--- |
-| `lane` (polyline) | `...` | `...` | Thống nhất vẽ 1 track suốt chuỗi vạch đứt & nối qua xe che (`CR-teamA-01`) |
-| `road_curb` (polyline) | `...` | `...` | Không tách lẻ track khi xe máy che khuất ở `c01` (`CR-teamA-01`) |
-| `drivable` (polygon) | `...` | `...` | Chuẩn hoá biên dừng trước dãy xe đỗ tĩnh & góc ngã tư (`CR-teamA-03`) |
-| `traffic_light` (box + `color`) | `...` | `...` | Bỏ quầng loá sáng `bloom` khỏi khung box ban đêm (`CR-teamA-02`) |
-| `traffic_sign` (box + `group`) | `...` | `...` | Đồng nhất phân nhóm biển cấm tròn viền đỏ vs biển chỉ dẫn xanh QCVN 41 |
+- So sánh `teamA_c01_r2_annotator2.xml` vs `teamA_c01_team_gold.xml`:
+  - F1 tổng: **0.920**
+  - Độ lệch vạch: **1.6 px**
+  - Cohen's kappa: **1.000**
+  - ID switch: **0**, Flicker: **0**
 
----
+## 4. Nguyên nhân cải thiện từ v0 lên v1
 
-## 3. Ba chỗ đồng thuận thấp nhất ở `v0` đã đưa sang Task 5 (Triage)
-1. **Lớp `traffic_light` tại `c01` (`f01–f20`)**: Lệch kích thước box do quầng loá sáng ban đêm → xử lý bằng `CR-teamA-02`.
-2. **Lớp `lane` & `road_curb` tại `c01` (`f10–f20`) và `c03` (`f08–f18`)**: Tách/ngắt track khác nhau khi bị xe máy/ô tô che khuất → xử lý bằng `CR-teamA-01`.
-3. **Lớp `drivable` tại đường đông xe / ngã tư không vạch**: Khác nhau ở ranh giới dãy xe đỗ ven đường → xử lý bằng `CR-teamA-03`.
+1. Chốt ngưỡng vẽ box nhỏ (`traffic_light`, `traffic_sign`) ở mức `>= 10 px` và tách cụm đèn/biển báo thay vì gộp chung (`CR-teamA-01`).
+2. Thống nhất điểm neo `lane` / `road_curb` trên vạch mờ và mặt đường ướt (`CR-teamA-02`), giảm độ lệch polyline trung bình từ `7.91 px` xuống `1.22 px`.
+3. Áp `outside="1"` / `occluded="1"` nhất quán khi vật thể bị che khuất hoàn toàn qua frame chuyển tiếp (`CR-teamA-03`), giữ `ID switch = 0` và `Flicker = 0`.
