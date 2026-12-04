@@ -24,7 +24,7 @@ Mẫu kiểm gồm track ID 0–9, đều thuộc lớp `traffic_light`. Khi đ�
 | Giữ nguyên (`accept`) | 0 / 10 | 0% | Các track trong mẫu vẫn cần bổ sung thuộc tính. |
 | Phải sửa (`edit`) | 10 / 10 | 100% | Bổ sung `color`, `relevance`, `occluded`. Rà `outside` cho track 0 tại f05 và track 5 tại f11. |
 | Phải xóa (`delete`) | 0 / 10 | 0% | Chưa có track nào trong mẫu cần xóa toàn bộ. |
-| Bỏ sót (`missed`) | Cần rà thêm| — | Cần đối chiếu các đối tượng hợp lệ trên toàn bộ 20 frame của `c06`. |
+| Bỏ sót (`missed`) | +2 track | — | Đối chiếu bản hoàn thiện `teamA_c06_annotator2.xml` (20 track chuẩn): người gán phải bổ sung mới 1 biển báo phụ ở xa và vẽ lại 1 đoạn `road_curb` đảo dẫn hướng sau giao lộ. |
 | ID switch trước khi sửa | 0 | — | SAM 3 Video giữ ID theo đối tượng trong từng clip. |
 
 ## 3. Các điểm cần rà từ kết quả pre-label

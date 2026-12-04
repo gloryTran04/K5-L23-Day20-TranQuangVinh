@@ -1,7 +1,7 @@
 sample_id,xml_file,frame,track_id,label,shape_type,qc_code,severity,result,reviewer_note
 D01,sources.csv (c01-c10),clip_all,-,all,dataset,QCD-25,chính,PASS,10 clip CC/Open đủ URL và license trong sources.csv
 D02,form_evidence/*_blurred.jpg,"c01_f15,c03_f12,c08_f16",-,privacy,dataset,QCD-26,nặng,PASS,Đã blur mặt/biển số qua code/blur_privacy.py (QCD-26 OK)
-D03,d:/day16/frames (c01-c10),200_frames,-,frames,dataset,QCD-27,nặng,PASS,"Kiểm cục bộ đủ 10x20 frame 1280px, 0 trùng lặp"
+D03,frames/ (c01-c10),200_frames,-,frames,dataset,QCD-27,nặng,PASS,"Kiểm cục bộ bằng validate_qcd.py đủ 10x20 frame 1280px, 0 trùng lặp"
 S01,teamA_c03_annotator2.xml,7,0,traffic_light,box,QCV-21,chính,FAIL,"Box hơi rộng quanh rìa vật thể, đã siết lại theo guideline v1"
 S02,teamA_c03_annotator2.xml,17,0,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
 S03,teamA_c03_annotator2.xml,12,1,traffic_light,box,QCV-21,nhẹ,PASS,Đạt chuẩn guideline v1
