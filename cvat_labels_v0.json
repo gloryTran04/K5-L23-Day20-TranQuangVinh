@@ -1,0 +1,161 @@
+[
+  {
+    "name": "lane",
+    "color": "#00e5ff",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "line_style",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "solid",
+          "dashed",
+          "double"
+        ],
+        "default_value": "dashed"
+      },
+      {
+        "name": "color",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "white",
+          "yellow"
+        ],
+        "default_value": "white"
+      },
+      {
+        "name": "occluded",
+        "input_type": "checkbox",
+        "mutable": true,
+        "values": [
+          "false"
+        ],
+        "default_value": "false"
+      }
+    ]
+  },
+  {
+    "name": "road_curb",
+    "color": "#ff9100",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "curb_type",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "sidewalk",
+          "median",
+          "barrier"
+        ],
+        "default_value": "sidewalk"
+      },
+      {
+        "name": "side",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "left",
+          "right"
+        ],
+        "default_value": "right"
+      },
+      {
+        "name": "occluded",
+        "input_type": "checkbox",
+        "mutable": true,
+        "values": [
+          "false"
+        ],
+        "default_value": "false"
+      }
+    ]
+  },
+  {
+    "name": "drivable",
+    "color": "#00c853",
+    "type": "polygon",
+    "attributes": [
+      {
+        "name": "surface",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "normal",
+          "wet_glare",
+          "construction"
+        ],
+        "default_value": "normal"
+      }
+    ]
+  },
+  {
+    "name": "traffic_light",
+    "color": "#ff1744",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "input_type": "select",
+        "mutable": true,
+        "values": [
+          "red",
+          "yellow",
+          "green",
+          "off_unknown"
+        ],
+        "default_value": "red"
+      },
+      {
+        "name": "relevance",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "ego_relevant",
+          "other_dir"
+        ],
+        "default_value": "ego_relevant"
+      },
+      {
+        "name": "occluded",
+        "input_type": "checkbox",
+        "mutable": true,
+        "values": [
+          "false"
+        ],
+        "default_value": "false"
+      }
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#ffd600",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "sign_group",
+        "input_type": "select",
+        "mutable": false,
+        "values": [
+          "prohibitory",
+          "warning",
+          "mandatory",
+          "guide_info",
+          "unknown"
+        ],
+        "default_value": "guide_info"
+      },
+      {
+        "name": "occluded",
+        "input_type": "checkbox",
+        "mutable": true,
+        "values": [
+          "false"
+        ],
+        "default_value": "false"
+      }
+    ]
+  }
+]

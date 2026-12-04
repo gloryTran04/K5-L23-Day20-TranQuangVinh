@@ -1,0 +1,25 @@
+# Không đẩy dữ liệu video, ảnh frame, contact sheet lên GitHub
+# (Tuân thủ quy định bản quyền nguồn & quyền riêng tư QCD-25 / QCD-26 Lab Ngày 20)
+raw/
+clips/
+frames/
+keyframes/
+contact_sheets/
+form_evidence/
+contact_sheet.jpg
+*.mp4
+*.webm
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# File tạm hệ thống, Microsoft Office & Python
+.DS_Store
+~$*
+__pycache__/
+*.py[cod]
+.venv/
+venv/

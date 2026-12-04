@@ -1,0 +1,5 @@
+sample_id,clip_id,frame_or_scope,track_id,label,qc_code,severity,result,reviewer_note
+D01,ALL,sources.csv + 10 clips,—,dataset_source,QCD-25,nặng,PASS,"Đủ 10 dòng nguồn & giấy phép hợp lệ trong sources.csv"
+D02,ALL,form_evidence + present.pdf,—,privacy_blur,QCD-26,chính,PASS,"Đã làm mờ toàn bộ biển số xe & mặt người trên ảnh gửi Form/Slide"
+D03,ALL,frames/c01..c10,—,frame_spec,QCD-27,nhẹ,PASS,"Đủ 10x20=200 frame rộng 1280px, đúng thứ tự %03d, 0 frame trùng (validate_qcd.py PASS)"
+S01,c02,f01,1,road_curb,NONE,OK,PASS,"Chạy python3 code/qc_tracks.py cvat_export/*.xml --sample-csv qc2_sheet.csv để điền tự động >=60 nhãn thực tế"
